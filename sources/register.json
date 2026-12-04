@@ -1,0 +1,153 @@
+[
+  {
+    "id": "S1",
+    "author_or_group": "METR",
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "date": "2025",
+    "retrieved": "2026-12-04",
+    "repository": "METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs",
+    "commit": "7ff2d7670235f531dff77eff58355bd77392f396",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs/blob/7ff2d7670235f531dff77eff58355bd77392f396/README.md",
+        "sha256": "8d9ce0ac356c12606299a7f2f3a5ccad4b0ce2e344759e837bc65d4542541dd4"
+      },
+      {
+        "path": "regression.py",
+        "url": "https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs/blob/7ff2d7670235f531dff77eff58355bd77392f396/regression.py",
+        "sha256": "41307fa0b2f617eb815fdaaf41ee18c04fb7332eab118e86c1556154f496afd6"
+      },
+      {
+        "path": "data_complete.csv",
+        "url": "https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs/blob/7ff2d7670235f531dff77eff58355bd77392f396/data_complete.csv",
+        "sha256": "1493fc46dc379b15d2c39273fa7a7ee98767ff0d90dea113f300d7338f165746"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Released data and core analysis; reproduced locally. Full paper not read. No native/cross-platform comparison."
+  },
+  {
+    "id": "S2",
+    "author_or_group": "React Native contributors",
+    "title": "React Native showcase",
+    "date": "n.d.",
+    "retrieved": "2026-12-04",
+    "repository": "facebook/react-native-website",
+    "commit": "fe6a90bd0add45a7a9d42597dcdcaeb78e0e8f4c",
+    "files": [
+      {
+        "path": "website/showcase.json",
+        "url": "https://github.com/facebook/react-native-website/blob/fe6a90bd0add45a7a9d42597dcdcaeb78e0e8f4c/website/showcase.json",
+        "sha256": "5934d39faf3b45591f1acaa1aca522c01acb00093229ea5b2bb702322809435d"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Framework-maintained application list. Discovery leads only; no independent architecture verification or trend denominator."
+  },
+  {
+    "id": "S3",
+    "author_or_group": "React Native contributors",
+    "title": "Use a framework to build React Native apps",
+    "date": "2024-06-25",
+    "retrieved": "2026-12-04",
+    "repository": "facebook/react-native-website",
+    "commit": "fe6a90bd0add45a7a9d42597dcdcaeb78e0e8f4c",
+    "files": [
+      {
+        "path": "website/blog/2024-06-25-use-a-framework-to-build-react-native-apps.mdx",
+        "url": "https://github.com/facebook/react-native-website/blob/fe6a90bd0add45a7a9d42597dcdcaeb78e0e8f4c/website/blog/2024-06-25-use-a-framework-to-build-react-native-apps.mdx",
+        "sha256": "f3a99c1fdafeaebfe81a117ee7f10867bd8ab3c7e6e61fd15116701e0c57df52"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Official guidance; not empirical productivity evidence."
+  },
+  {
+    "id": "S4",
+    "author_or_group": "React Native contributors",
+    "title": "React Native 0.85 — New Animation Backend, New Jest Preset Package",
+    "date": "2026-04-07",
+    "retrieved": "2026-12-04",
+    "repository": "facebook/react-native-website",
+    "commit": "fe6a90bd0add45a7a9d42597dcdcaeb78e0e8f4c",
+    "files": [
+      {
+        "path": "website/blog/2026-04-07-react-native-0.85.mdx",
+        "url": "https://github.com/facebook/react-native-website/blob/fe6a90bd0add45a7a9d42597dcdcaeb78e0e8f4c/website/blog/2026-04-07-react-native-0.85.mdx",
+        "sha256": "e32405bd1b5d72ccab6aba5d241a5b1d29f505482d351d73e8513acfb67bfd69"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Relevant release documentation inspected: multiple CDP clients including AI agents. No measured AI effect."
+  },
+  {
+    "id": "S5",
+    "author_or_group": "React Native contributors",
+    "title": "React Native 0.79 — Faster tooling, faster startup and much more",
+    "date": "2025-04-08",
+    "retrieved": "2026-12-04",
+    "repository": "facebook/react-native-website",
+    "commit": "fe6a90bd0add45a7a9d42597dcdcaeb78e0e8f4c",
+    "files": [
+      {
+        "path": "website/blog/2025-04-08-react-native-0.79.mdx",
+        "url": "https://github.com/facebook/react-native-website/blob/fe6a90bd0add45a7a9d42597dcdcaeb78e0e8f4c/website/blog/2025-04-08-react-native-0.79.mdx",
+        "sha256": "ba64a437328907362355bf4b191dd2df167da21e69eea113b16403467cb95004"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Project-reported Discord startup result; no independent reproduction, AI treatment, or native comparator."
+  },
+  {
+    "id": "S6",
+    "author_or_group": "Flutter contributors",
+    "title": "evals: Evaluation framework for testing AI agents’ ability to write Dart and Flutter code",
+    "date": "n.d.",
+    "retrieved": "2026-12-04",
+    "repository": "flutter/evals",
+    "commit": "739c590ad0e028b1393a8604574463e287e5078e",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "https://github.com/flutter/evals/blob/739c590ad0e028b1393a8604574463e287e5078e/README.md",
+        "sha256": "4e0a089f3d91e2f5f4ca72afde1976a70410611eae6592f1394cc1ad072864e9"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Official repository README read; unstable framework, not a measured native/cross-platform comparison. Not executed."
+  },
+  {
+    "id": "S7",
+    "author_or_group": "Raut, M.",
+    "title": "Mobile Bench: Benchmarks for AI on mobile engineering work",
+    "date": "2026",
+    "retrieved": "2026-12-04",
+    "repository": "msr2604/mobile-bench",
+    "commit": "181cc9106fc7c0183ee64191bf2a3fac73d9f5e2",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "https://github.com/msr2604/mobile-bench/blob/181cc9106fc7c0183ee64191bf2a3fac73d9f5e2/README.md",
+        "sha256": "690b0f16e24f6815d273b5219bb454f718c0b9b25fc425386bab93356b48d3e4"
+      },
+      {
+        "path": "review-bench/README.md",
+        "url": "https://github.com/msr2604/mobile-bench/blob/181cc9106fc7c0183ee64191bf2a3fac73d9f5e2/review-bench/README.md",
+        "sha256": "d71137501567c0365d8fe9ac53bf1810c570d895a9a541b092beb604008fae12"
+      },
+      {
+        "path": "impl-bench/README.md",
+        "url": "https://github.com/msr2604/mobile-bench/blob/181cc9106fc7c0183ee64191bf2a3fac73d9f5e2/impl-bench/README.md",
+        "sha256": "9e3b971d4885d2f0809ab446b2c9a292a5ca629863acea0fd9b40b32eba514ba"
+      },
+      {
+        "path": "review-bench/docs/related-work.md",
+        "url": "https://github.com/msr2604/mobile-bench/blob/181cc9106fc7c0183ee64191bf2a3fac73d9f5e2/review-bench/docs/related-work.md",
+        "sha256": "b94edd040ae03f35391796d42368c582a1ba36d1fb96fa8f6bb807ceaa4cfc28"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Independent work in progress. Draft/model-checked labels, inconsistent reported task totals, no real-app implementation results. Not executed; related work is leads only."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "retrieved": "2026-12-04",
+    "url": "https://arxiv.org/abs/2302.06590",
+    "result": "Proxy tunnel 403 Forbidden; content not read"
+  },
+  {
+    "retrieved": "2026-12-04",
+    "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+    "result": "Proxy tunnel 403 Forbidden; content not read"
+  },
+  {
+    "retrieved": "2026-12-04",
+    "url": "https://shopify.engineering/react-native-future-mobile",
+    "result": "Proxy tunnel 403 Forbidden; content not read"
+  },
+  {
+    "retrieved": "2026-12-04",
+    "url": "https://reactnative.dev/showcase",
+    "result": "Proxy tunnel 403 Forbidden; content not read"
+  },
+  {
+    "retrieved": "2026-12-04",
+    "url": "https://api.openalex.org/works?search=generative%20AI%20native%20cross%20platform%20mobile%20development&per-page=5",
+    "result": "Proxy tunnel 403 Forbidden; content not read"
+  },
+  {
+    "retrieved": "2026-12-04",
+    "url": "https://raw.githubusercontent.com/METR/early-2025-ai-experienced-os-dev-study/main/README.md",
+    "result": "404 from guessed path; subsequently found correct repository by search"
+  },
+  {
+    "retrieved": "2026-12-04",
+    "url": "https://raw.githubusercontent.com/facebook/react-native-website/main/website/blog/2020-01-29-react-native-at-shopify.md",
+    "result": "404; not used as evidence"
+  },
+  {
+    "retrieved": "2026-12-04",
+    "url": "https://github.com/search?q=%22react+native%22+%22generative+AI%22&type=repositories",
+    "result": "49 repository matches reported; first page mostly AI-in-app demonstrations, not comparative productivity studies. Not used as outcome evidence."
+  }
+]

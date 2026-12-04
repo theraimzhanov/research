@@ -1,0 +1,42 @@
+{
+  "retrieved": "2026-12-04",
+  "method": "GitHub public repository-search HTML; returned metadata only",
+  "coverage": "First results page for each query; no academic database coverage",
+  "queries": [
+    {
+      "query": "org:METR early 2025",
+      "count": 1,
+      "results": [
+        {
+          "hl_name": "METR/Measuring-<em>Early</em>-<em>2025</em>-AI-on-Exp-OSS-Devs",
+          "hl_trunc_description": "Measuring the Impact of <em>Early</em>-<em>2025</em> AI on Experienced Open-Source Developer Productivity: <a href=\"https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/\" rel=\"nofollow\">https://metr.org/blog/2025-07-10-early-2025-ai-e\u2026</a>"
+        }
+      ]
+    },
+    {
+      "query": "org:METR developer productivity",
+      "count": 1,
+      "results": [
+        {
+          "hl_name": "METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs",
+          "hl_trunc_description": "Measuring the Impact of Early-2025 AI on Experienced Open-Source <em>Developer</em> <em>Productivity</em>: <a href=\"https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/\" rel=\"nofollow\">https://metr.org/blog/2025-07-10-early-2025-ai-e\u2026</a>"
+        }
+      ]
+    },
+    {
+      "query": "\"2302.06590\"",
+      "count": 0,
+      "results": []
+    },
+    {
+      "query": "\"native\" \"AI\" \"benchmark\" mobile",
+      "count": 1,
+      "results": [
+        {
+          "hl_name": "msr2604/<em>mobile</em>-bench",
+          "hl_trunc_description": "<em>Benchmarks</em> for <em>AI</em> on <em>mobile</em> engineering work: code review and implementation across Android, iOS, Flutter and React <em>Native</em>."
+        }
+      ]
+    }
+  ]
+}
