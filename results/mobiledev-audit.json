@@ -1,0 +1,105 @@
+{
+  "source": "S8; manually transcribed Tables 2 and 9, visually inspected PDF pages 5 and 21",
+  "input_sha256": {
+    "mobiledev-table2.csv": "d295beaaa1083f05ec872a14ebcc9b6177cc3d3c5ad5617696e9bfe45aa499fc",
+    "mobiledev-table9.csv": "ba13024b1ff50d40f3297e31be0692a326547d3ff979abba06f190b5214f1a4f"
+  },
+  "framework_counts": {
+    "Flutter": 63,
+    "Android Native": 328,
+    "React Native": 16
+  },
+  "framework_percent": {
+    "Flutter": 15.47911547911548,
+    "Android Native": 80.58968058968058,
+    "React Native": 3.9312039312039313
+  },
+  "top_four_repositories": [
+    {
+      "repository": "thunderbird-android",
+      "tasks": 100
+    },
+    {
+      "repository": "wordpress-android",
+      "tasks": 84
+    },
+    {
+      "repository": "element-x-android",
+      "tasks": 68
+    },
+    {
+      "repository": "zulip-flutter",
+      "tasks": 51
+    }
+  ],
+  "top_four_share": 0.7444717444717445,
+  "flutter_zulip_share": 0.8095238095238095,
+  "rn_nmf_share": 0.6875,
+  "rates": [
+    {
+      "retrieval": "Automated",
+      "model": "Claude Sonnet 4.5",
+      "reported_percent": 4.23,
+      "resolved": 17,
+      "nominal_tasks": 407,
+      "all_407_task_percent": 4.176904176904177
+    },
+    {
+      "retrieval": "Automated",
+      "model": "Qwen3 Coder",
+      "reported_percent": 3.33,
+      "resolved": 13,
+      "nominal_tasks": 407,
+      "all_407_task_percent": 3.194103194103194
+    },
+    {
+      "retrieval": "Automated",
+      "model": "GPT-5.2",
+      "reported_percent": 3.23,
+      "resolved": 13,
+      "nominal_tasks": 407,
+      "all_407_task_percent": 3.194103194103194
+    },
+    {
+      "retrieval": "Automated",
+      "model": "Gemini 2.5 Flash",
+      "reported_percent": 3.24,
+      "resolved": 13,
+      "nominal_tasks": 407,
+      "all_407_task_percent": 3.194103194103194
+    },
+    {
+      "retrieval": "Oracle",
+      "model": "Claude Sonnet 4.5",
+      "reported_percent": 5.69,
+      "resolved": 23,
+      "nominal_tasks": 407,
+      "all_407_task_percent": 5.651105651105651
+    },
+    {
+      "retrieval": "Oracle",
+      "model": "Qwen3 Coder",
+      "reported_percent": 2.57,
+      "resolved": 10,
+      "nominal_tasks": 407,
+      "all_407_task_percent": 2.457002457002457
+    },
+    {
+      "retrieval": "Oracle",
+      "model": "GPT-5.2",
+      "reported_percent": 4.53,
+      "resolved": 18,
+      "nominal_tasks": 407,
+      "all_407_task_percent": 4.422604422604422
+    },
+    {
+      "retrieval": "Oracle",
+      "model": "Gemini 2.5 Flash",
+      "reported_percent": 1.98,
+      "resolved": 8,
+      "nominal_tasks": 407,
+      "all_407_task_percent": 1.9656019656019657
+    }
+  ],
+  "interpretation": "All-407 rates are conservative denominator standardizations from published resolved counts, not reruns or corrections to the authors metric. Automated table caption excludes missing predictions; exact per-model denominators and oracle exclusions need released run records."
+}

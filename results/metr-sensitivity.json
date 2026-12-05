@@ -1,0 +1,178 @@
+{
+  "generated_utc": "2026-12-05T07:13:05.544885+00:00",
+  "source_commit": "7ff2d7670235f531dff77eff58355bd77392f396",
+  "data_sha256": "1493fc46dc379b15d2c39273fa7a7ee98767ff0d90dea113f300d7338f165746",
+  "status": "exploratory_post_hoc",
+  "specifications": [
+    {
+      "specification": "published_specification",
+      "n": 246,
+      "developers": 16,
+      "effect": 0.1883999411634184,
+      "cluster_t_ci95_low": 0.002501642390759314,
+      "cluster_t_ci95_high": 0.4087701809537049,
+      "inference_df": 15.0,
+      "formula": "np.log(total) ~ ai_treatment + np.log(predicted_time_no_ai)"
+    },
+    {
+      "specification": "complete_case",
+      "n": 230,
+      "developers": 16,
+      "effect": 0.20115093450407212,
+      "cluster_t_ci95_low": 0.011488036838963565,
+      "cluster_t_ci95_high": 0.4263772925766244,
+      "inference_df": 15.0,
+      "formula": "np.log(total) ~ ai_treatment + np.log(predicted_time_no_ai)"
+    },
+    {
+      "specification": "treatment_group_median_imputation",
+      "n": 246,
+      "developers": 16,
+      "effect": 0.18656601133779477,
+      "cluster_t_ci95_low": -0.000660088873697762,
+      "cluster_t_ci95_high": 0.40886887793290627,
+      "inference_df": 15.0,
+      "formula": "np.log(total) ~ ai_treatment + np.log(predicted_time_no_ai)"
+    },
+    {
+      "specification": "zero_review_time_for_missing",
+      "n": 246,
+      "developers": 16,
+      "effect": 0.18220066246138686,
+      "cluster_t_ci95_low": -0.00479622863528474,
+      "cluster_t_ci95_high": 0.4043339128504568,
+      "inference_df": 15.0,
+      "formula": "np.log(total) ~ ai_treatment + np.log(predicted_time_no_ai)"
+    },
+    {
+      "specification": "initial_implementation_only",
+      "n": 246,
+      "developers": 16,
+      "effect": 0.1982640554239141,
+      "cluster_t_ci95_low": -0.020651860737827953,
+      "cluster_t_ci95_high": 0.4661147440405672,
+      "inference_df": 15.0,
+      "formula": "np.log(total) ~ ai_treatment + np.log(predicted_time_no_ai)"
+    },
+    {
+      "specification": "developer_fixed_effects",
+      "n": 246,
+      "developers": 16,
+      "effect": 0.1492567478112379,
+      "cluster_t_ci95_low": -0.05470489131555408,
+      "cluster_t_ci95_high": 0.3972261786351459,
+      "inference_df": 15.0,
+      "formula": "np.log(total) ~ ai_treatment + np.log(predicted_time_no_ai) + C(dev_id)"
+    }
+  ],
+  "missingness_by_treatment": [
+    {
+      "ai_allowed": false,
+      "tasks": 110,
+      "missing_review_time": 7,
+      "observed_review_mean_minutes": 9.70873786407767,
+      "observed_review_median_minutes": 0.0
+    },
+    {
+      "ai_allowed": true,
+      "tasks": 136,
+      "missing_review_time": 9,
+      "observed_review_mean_minutes": 14.94488188976378,
+      "observed_review_median_minutes": 4.0
+    }
+  ],
+  "leave_one_developer_out": [
+    {
+      "omitted_anonymous_dev_id": 26,
+      "n": 229,
+      "effect": 0.18463032455698772
+    },
+    {
+      "omitted_anonymous_dev_id": 90,
+      "n": 235,
+      "effect": 0.1738014969812724
+    },
+    {
+      "omitted_anonymous_dev_id": 105,
+      "n": 227,
+      "effect": 0.18446287348003682
+    },
+    {
+      "omitted_anonymous_dev_id": 115,
+      "n": 238,
+      "effect": 0.16771168505605902
+    },
+    {
+      "omitted_anonymous_dev_id": 143,
+      "n": 229,
+      "effect": 0.16880127923675797
+    },
+    {
+      "omitted_anonymous_dev_id": 229,
+      "n": 244,
+      "effect": 0.19433903304154132
+    },
+    {
+      "omitted_anonymous_dev_id": 251,
+      "n": 238,
+      "effect": 0.18775864311121465
+    },
+    {
+      "omitted_anonymous_dev_id": 282,
+      "n": 229,
+      "effect": 0.15087142592844155
+    },
+    {
+      "omitted_anonymous_dev_id": 559,
+      "n": 236,
+      "effect": 0.2156879421029534
+    },
+    {
+      "omitted_anonymous_dev_id": 605,
+      "n": 226,
+      "effect": 0.1895653648916221
+    },
+    {
+      "omitted_anonymous_dev_id": 655,
+      "n": 222,
+      "effect": 0.24487826188519718
+    },
+    {
+      "omitted_anonymous_dev_id": 693,
+      "n": 218,
+      "effect": 0.2439456083642012
+    },
+    {
+      "omitted_anonymous_dev_id": 755,
+      "n": 235,
+      "effect": 0.175962475197959
+    },
+    {
+      "omitted_anonymous_dev_id": 759,
+      "n": 228,
+      "effect": 0.19374313398602305
+    },
+    {
+      "omitted_anonymous_dev_id": 760,
+      "n": 231,
+      "effect": 0.1684779698602611
+    },
+    {
+      "omitted_anonymous_dev_id": 914,
+      "n": 225,
+      "effect": 0.1728571335238768
+    }
+  ],
+  "bootstrap": {
+    "unit": "developer, all tasks retained",
+    "draws": 2000,
+    "seed": 20261205,
+    "imputation": "recomputed treatment-group means within each draw",
+    "percentile_interval95": [
+      0.02159537712634681,
+      0.37365213703491884
+    ],
+    "median": 0.18512642033880888,
+    "caveat": "Only 16 observed developer clusters; percentile interval is exploratory, not randomization inference or population validation."
+  }
+}

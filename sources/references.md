@@ -1,6 +1,6 @@
 # References and retrieval status
 
-APA-style working references. Corporate/group attribution refers to the inspected repository material, not an assertion about paper authorship. Verify individual article authors and final publication metadata for the submission. Access date: December 4, 2026. Immutable GitHub snapshots were read; linked public websites were not necessarily accessible.
+APA-style working references. Corporate/group attribution refers to the inspected repository material, not an assertion about paper authorship. Verify individual article authors and final publication metadata for the submission. Access dates: December 4–5, 2026 (recorded per source). Immutable GitHub snapshots were read; linked public websites were not necessarily accessible.
 
 ## Inspected sources
 
@@ -52,9 +52,53 @@ Evidence boundary: Independent work in progress. Draft/model-checked labels, inc
 - AI coding productivity candidate: https://arxiv.org/abs/2302.06590 . Direct request blocked; bibliographic details and reported effects require verification.
 - Shopify migration account candidate: https://shopify.engineering/react-native-future-mobile . Blocked; no findings extracted.
 - Mercari migration lead linked by the showcase: https://medium.com/mercari-engineering/why-we-decided-to-rewrite-our-ios-android-apps-from-scratch-in-react-native-9f1737558299 . Article not retrieved; title alone is not evidence of timing or AI motivation.
-- MobileDev-Bench: https://arxiv.org/html/2603.24946 . Found in S7 related work; original not read, statistics not adopted.
+- MobileDev-Bench arXiv version: https://arxiv.org/html/2603.24946 . arXiv remains blocked; an author-hosted full PDF has now been inspected as S8. Do not assume both versions are identical.
 - SWE-Bench Mobile: https://arxiv.org/abs/2602.09540 . Found in S7 related work; original not read.
 - SwiftEval: https://arxiv.org/pdf/2505.24324 . Found in S7 related work; original not read.
 - Historical cross-platform-to-native cases, including Airbnb, need first-party source retrieval and explicit chronology. Do not infer AI causation from earlier migrations.
 
 These leads are deliberately outside the inspected bibliography. Discovering a link does not validate its contents, authorship, or reported results.
+
+## Sources added December 5, 2026
+
+### S8
+
+Fakorede, M., Upadhyay, K., Siddique, A. B., & Farooq, U.. (2026). *MobileDev-Bench: A Benchmark for Issue Resolution in Mobile Application Development* [Preprint]. GitHub. https://github.com/MobileDev-Bench/mobiledev-bench.github.io/blob/44aefc849f03d3a146d0c2e8979d3d22bc608e12/static/pdfs/MobileDev_Bench_NeurIPS.pdf
+
+Evidence boundary: Author-hosted full preprint retrieved and relevant main text/methods/appendices critically inspected; PDF says Preprint. Filename does not prove NeurIPS acceptance. Tables 2 and 9 transcribed and visually checked. No benchmark rerun, no native iOS or human-time control.
+
+### S9
+
+MobileDev-Bench contributors. (n.d.). *MobileDev-Bench code and evaluation documentation* [Repository material]. GitHub. https://github.com/MobileDev-Bench/mobiledev-bench/blob/1d402979dbafc0aae4ccf3946e60c532b5192a8a/README.md
+
+Evidence boundary: Repository documentation inspected, not installed/executed. Current mini-swe-agent instructions differ from the preprint Agentless protocol. Freeze paper and code versions separately.
+
+### S10
+
+Zulip contributors. (n.d.). *Zulip Mobile (legacy, unsupported)* [Repository material]. GitHub. https://github.com/zulip/zulip-mobile/blob/d7cf6da79b4b9467e240b42f24330e97390a8aff/README.md
+
+Evidence boundary: First-party README states Flutter app launched June 7, 2025; no AI motive or comparative cost estimate provided.
+
+### S11
+
+Zulip contributors. (n.d.). *Zulip Android plan* [Repository material]. GitHub. https://github.com/zulip/zulip-android/blob/b56d9221b978b4e494e1a792a22bb232350e56fb/android-strategy.md
+
+Evidence boundary: First-party plan to move Java Android work to shared React Native development; exact announcement year not established from this file. A plan is not proof of realized savings.
+
+### S12
+
+Shopify. (n.d.). *React Native Performance maintenance notice* [Repository material]. GitHub. https://github.com/Shopify/react-native-performance/blob/44e0d930b5519a51db57c6ce35277b8b6518e302/README.md
+
+Evidence boundary: First-party package deprecation only; does not document a Shopify application rewrite or AI motivation.
+
+### S13
+
+Airbnb contributors. (n.d.). *Native Navigation* [Repository material]. GitHub. https://github.com/airbnb/native-navigation/blob/3d90943e25e78fac1b58e7ee12fea190121a1559/README.md
+
+Evidence boundary: Library documentation inspected as a candidate source; insufficient evidence for app migration, timing, or AI motivation.
+
+### S14
+
+Dropbox contributors. (n.d.). *Djinni* [Repository material]. GitHub. https://github.com/dropbox/djinni/blob/4f3aa6971b2b539cfadec4df2243a268651c4de3/README.md
+
+Evidence boundary: Explains shared C++ with platform-specific Java/Objective-C and says Dropbox no longer maintains this repo. Neither app migration nor AI motivation established.

@@ -1,0 +1,9 @@
+retrieval,model,resolved,nominal_tasks,reported_rate_percent,source_table,source_page
+Automated,Claude Sonnet 4.5,17,407,4.23,9,21
+Automated,Qwen3 Coder,13,407,3.33,9,21
+Automated,GPT-5.2,13,407,3.23,9,21
+Automated,Gemini 2.5 Flash,13,407,3.24,9,21
+Oracle,Claude Sonnet 4.5,23,407,5.69,9,21
+Oracle,Qwen3 Coder,10,407,2.57,9,21
+Oracle,GPT-5.2,18,407,4.53,9,21
+Oracle,Gemini 2.5 Flash,8,407,1.98,9,21

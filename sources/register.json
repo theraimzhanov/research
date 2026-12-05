@@ -149,5 +149,146 @@
     ],
     "status": "inspected",
     "limits": "Independent work in progress. Draft/model-checked labels, inconsistent reported task totals, no real-app implementation results. Not executed; related work is leads only."
+  },
+  {
+    "id": "S8",
+    "author_or_group": "Fakorede, M., Upadhyay, K., Siddique, A. B., & Farooq, U.",
+    "title": "MobileDev-Bench: A Benchmark for Issue Resolution in Mobile Application Development",
+    "date": "2026",
+    "retrieved": "2026-12-05",
+    "repository": "MobileDev-Bench/mobiledev-bench.github.io",
+    "commit": "44aefc849f03d3a146d0c2e8979d3d22bc608e12",
+    "files": [
+      {
+        "path": "static/pdfs/MobileDev_Bench_NeurIPS.pdf",
+        "url": "https://github.com/MobileDev-Bench/mobiledev-bench.github.io/blob/44aefc849f03d3a146d0c2e8979d3d22bc608e12/static/pdfs/MobileDev_Bench_NeurIPS.pdf",
+        "sha256": "3f18e14be5b9afc1c3e7d9b2f718f1f32fd6433992c642d2fb853513feeeb718"
+      },
+      {
+        "path": "index.html",
+        "url": "https://github.com/MobileDev-Bench/mobiledev-bench.github.io/blob/44aefc849f03d3a146d0c2e8979d3d22bc608e12/index.html",
+        "sha256": "3465709be444c7a021253136ad55506b68172205fe83ab261c55bfcc7ff1da8b"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Author-hosted full preprint retrieved and relevant main text/methods/appendices critically inspected; PDF says Preprint. Filename does not prove NeurIPS acceptance. Tables 2 and 9 transcribed and visually checked. No benchmark rerun, no native iOS or human-time control."
+  },
+  {
+    "id": "S9",
+    "author_or_group": "MobileDev-Bench contributors",
+    "title": "MobileDev-Bench code and evaluation documentation",
+    "date": "n.d.",
+    "retrieved": "2026-12-05",
+    "repository": "MobileDev-Bench/mobiledev-bench",
+    "commit": "1d402979dbafc0aae4ccf3946e60c532b5192a8a",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "https://github.com/MobileDev-Bench/mobiledev-bench/blob/1d402979dbafc0aae4ccf3946e60c532b5192a8a/README.md",
+        "sha256": "c5df37a25408d319ac4add7bdd41d199d478905cad61109636fa6d418671ee5f"
+      },
+      {
+        "path": "mobiledev_bench/inference/README.md",
+        "url": "https://github.com/MobileDev-Bench/mobiledev-bench/blob/1d402979dbafc0aae4ccf3946e60c532b5192a8a/mobiledev_bench/inference/README.md",
+        "sha256": "1b526125559d4678917e8803a403753fc8606bdb9efdcd6f748bbb6048996c47"
+      },
+      {
+        "path": "mobiledev_bench/harness/README.md",
+        "url": "https://github.com/MobileDev-Bench/mobiledev-bench/blob/1d402979dbafc0aae4ccf3946e60c532b5192a8a/mobiledev_bench/harness/README.md",
+        "sha256": "fabf66d998cbe10ab6a3ae4f11293967519e37e418e1afdcfd508282bbd4f7dd"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Repository documentation inspected, not installed/executed. Current mini-swe-agent instructions differ from the preprint Agentless protocol. Freeze paper and code versions separately."
+  },
+  {
+    "id": "S10",
+    "author_or_group": "Zulip contributors",
+    "title": "Zulip Mobile (legacy, unsupported)",
+    "date": "n.d.",
+    "retrieved": "2026-12-05",
+    "repository": "zulip/zulip-mobile",
+    "commit": "d7cf6da79b4b9467e240b42f24330e97390a8aff",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "https://github.com/zulip/zulip-mobile/blob/d7cf6da79b4b9467e240b42f24330e97390a8aff/README.md",
+        "sha256": "92970c751aedd553434c41e6f855db8129f540c544f337f01e20d27869982e88"
+      }
+    ],
+    "status": "inspected",
+    "limits": "First-party README states Flutter app launched June 7, 2025; no AI motive or comparative cost estimate provided."
+  },
+  {
+    "id": "S11",
+    "author_or_group": "Zulip contributors",
+    "title": "Zulip Android plan",
+    "date": "n.d.",
+    "retrieved": "2026-12-05",
+    "repository": "zulip/zulip-android",
+    "commit": "b56d9221b978b4e494e1a792a22bb232350e56fb",
+    "files": [
+      {
+        "path": "android-strategy.md",
+        "url": "https://github.com/zulip/zulip-android/blob/b56d9221b978b4e494e1a792a22bb232350e56fb/android-strategy.md",
+        "sha256": "7e3755f0da81298a6470ab26433d8033c8a17b6fba8c881b6055a1af0edd52de"
+      }
+    ],
+    "status": "inspected",
+    "limits": "First-party plan to move Java Android work to shared React Native development; exact announcement year not established from this file. A plan is not proof of realized savings."
+  },
+  {
+    "id": "S12",
+    "author_or_group": "Shopify",
+    "title": "React Native Performance maintenance notice",
+    "date": "n.d.",
+    "retrieved": "2026-12-05",
+    "repository": "Shopify/react-native-performance",
+    "commit": "44e0d930b5519a51db57c6ce35277b8b6518e302",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "https://github.com/Shopify/react-native-performance/blob/44e0d930b5519a51db57c6ce35277b8b6518e302/README.md",
+        "sha256": "eb9efe6b6b41db0225f2f6d5f678747c6b3869c80d7eab39924ddbfd5ea1da3f"
+      }
+    ],
+    "status": "inspected",
+    "limits": "First-party package deprecation only; does not document a Shopify application rewrite or AI motivation."
+  },
+  {
+    "id": "S13",
+    "author_or_group": "Airbnb contributors",
+    "title": "Native Navigation",
+    "date": "n.d.",
+    "retrieved": "2026-12-05",
+    "repository": "airbnb/native-navigation",
+    "commit": "3d90943e25e78fac1b58e7ee12fea190121a1559",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "https://github.com/airbnb/native-navigation/blob/3d90943e25e78fac1b58e7ee12fea190121a1559/README.md",
+        "sha256": "be3211af422c958a55a65fa5bf7aefaa7c4510a28dcc4433d8888a4f5f1dfcf4"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Library documentation inspected as a candidate source; insufficient evidence for app migration, timing, or AI motivation."
+  },
+  {
+    "id": "S14",
+    "author_or_group": "Dropbox contributors",
+    "title": "Djinni",
+    "date": "n.d.",
+    "retrieved": "2026-12-05",
+    "repository": "dropbox/djinni",
+    "commit": "4f3aa6971b2b539cfadec4df2243a268651c4de3",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "https://github.com/dropbox/djinni/blob/4f3aa6971b2b539cfadec4df2243a268651c4de3/README.md",
+        "sha256": "e6f8a52773b8eb06f879aeccd97e39e31c179011bec1dbc2844d16ef7f2e2da2"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Explains shared C++ with platform-specific Java/Objective-C and says Dropbox no longer maintains this repo. Neither app migration nor AI motivation established."
   }
 ]

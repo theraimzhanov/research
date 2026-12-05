@@ -1,10 +1,19 @@
 # Progress and handoff
 
-## Checkpoint — December 4, 2026, America/Chicago
+## Checkpoint — December 5, 2026, America/Chicago
 
 Topic: Project 2, generative AI's effect on native versus cross-platform mobile development. User authorized research and GitHub updates to `theraimzhanov/research`. Default deliverable: university-level English report with APA-style references; no rubric or word count supplied.
 
-### Completed
+### Second installment completed
+
+- Rechecked runtime policy: enforced restricted network, no custom research domains applied; five direct research requests remain blocked.
+- Retrieved the authors’ full MobileDev-Bench preprint via their GitHub project repository, inspected methods and limitations, and audited Tables 2 and 9. No benchmark models were rerun.
+- Inspected 7 additional pinned sources (S8–S14). Verified Zulip’s React Native-to-Flutter launch statement and earlier Java-to-React-Native plan. No AI-attributed reverse migration established.
+- Ran six exploratory METR specifications, 16 influence checks, and 2,000 developer-cluster bootstrap draws. All point estimates remain positive, while several confidence intervals include zero.
+- Produced 144 explicitly hypothetical cost scenarios and three inspected figures.
+- Added a critical synthesis and separate reports for sensitivity, benchmark appraisal, company cases, and cost assumptions.
+
+### First installment completed
 
 - Read the uploaded proposal and separated hypotheses from evidence.
 - Cloned the initially empty research repository.
@@ -17,7 +26,7 @@ Topic: Project 2, generative AI's effect on native versus cross-platform mobile 
 
 1. Apply saved network-domain additions in environment settings; retry original sources.
 2. Read full academic papers and verify bibliographic metadata before citing their findings.
-3. Screen 2026 mobile-specific benchmarks and resolve documented source inconsistencies.
+3. Retrieve the MobileDev-Bench dataset and matching paper-era run records; distinguish current code from the inspected preprint protocol. Broaden beyond this one mobile benchmark.
 4. Collect first-party migration cases in both directions; do not assume AI motivation.
 5. Confirm paper length/rubric when available, Mac access, human-study feasibility, and any paid-tool budget before original experiments.
 6. Run feasible pilot, then draft and review the final paper over the planned month.
@@ -32,4 +41,4 @@ Use this existing checkout; do not create a worktree unless requested. Read `REA
 
 ### Timing
 
-Requested cutoff: December 4, 2026, 07:00 America/Chicago (13:00 UTC). No automatic timer/resumption or quota monitoring is available. Do not claim a background scheduler is running. Resume from this checkpoint when the conversation is active and access permits.
+Initial requested cutoff: December 4, 2026, 07:00 America/Chicago (13:00 UTC). The user requested the next batch on December 5; this checkpoint records work actually performed in that active session. No automatic timer/resumption or quota monitoring is available. Do not claim a background scheduler is running. Resume from this checkpoint when the conversation is active and access permits.

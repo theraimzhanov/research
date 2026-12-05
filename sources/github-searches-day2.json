@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-05",
+  "method": "First page of GitHub repository search; not full academic discovery",
+  "queries": [
+    {
+      "query": "org:METR website",
+      "count": 0,
+      "results": []
+    },
+    {
+      "query": "MobileDev-Bench",
+      "count": 2,
+      "results": [
+        {
+          "hl_name": "MobileDev-Bench/<em>mobiledev-bench</em>",
+          "hl_trunc_description": null
+        },
+        {
+          "hl_name": "MobileDev-Bench/<em>mobiledev</em>-<em>bench</em>.github.io",
+          "hl_trunc_description": null
+        }
+      ]
+    },
+    {
+      "query": "SwiftEval",
+      "count": 6,
+      "results": [
+        {
+          "hl_name": "omochi/<em>SwiftEval</em>",
+          "hl_trunc_description": "eval implementation for Swift"
+        },
+        {
+          "hl_name": "danielgindi/<em>SwiftEval</em>",
+          "hl_trunc_description": "Eval for Swift"
+        },
+        {
+          "hl_name": "hendersonBare/<em>SwiftEvals</em>",
+          "hl_trunc_description": null
+        },
+        {
+          "hl_name": "Ali-Row/<em>SwiftEval</em>",
+          "hl_trunc_description": "<em>SwiftEval</em> is a better way for students to fill out the student evaluation forms."
+        },
+        {
+          "hl_name": "omochi/<em>SwiftEvalExample</em>",
+          "hl_trunc_description": "Use-site example of <em>SwiftEval</em>"
+        },
+        {
+          "hl_name": "kedorev/<em>SwiftEval</em>",
+          "hl_trunc_description": null
+        }
+      ]
+    },
+    {
+      "query": "\"AI\" \"developer productivity\" experiment",
+      "count": 15,
+      "results": [
+        {
+          "hl_name": "fordlisa823/script-skyline-bridge-285",
+          "hl_trunc_description": "<em>Developer</em> <em>productivity</em> toolkit with <em>AI</em> workflow <em>experiments</em>."
+        },
+        {
+          "hl_name": "fordlisa823/vision-nova-flow-554",
+          "hl_trunc_description": "<em>Developer</em> <em>productivity</em> toolkit with <em>AI</em> workflow <em>experiments</em>."
+        },
+        {
+          "hl_name": "sanchezjason443/vision-market-terminal-743",
+          "hl_trunc_description": "<em>Developer</em> <em>productivity</em> toolkit with <em>AI</em> workflow <em>experiments</em>."
+        },
+        {
+          "hl_name": "lopezsamantha53/prompt-elm-growth-658",
+          "hl_trunc_description": "<em>Developer</em> <em>productivity</em> toolkit with <em>AI</em> workflow <em>experiments</em>."
+        },
+        {
+          "hl_name": "smithvictor564/atlas-clear-trading-420",
+          "hl_trunc_description": "<em>Developer</em> <em>productivity</em> toolkit with <em>AI</em> workflow <em>experiments</em>."
+        },
+        {
+          "hl_name": "crystal507421/code-liberty-advisors-921",
+          "hl_trunc_description": "<em>Developer</em> <em>productivity</em> toolkit with <em>AI</em> workflow <em>experiments</em>."
+        },
+        {
+          "hl_name": "lloyddavid784/query-monarch-assistant-600",
+          "hl_trunc_description": "<em>Developer</em> <em>productivity</em> toolkit with <em>AI</em> workflow <em>experiments</em>."
+        },
+        {
+          "hl_name": "lloyddavid784/vector-chelsea-communications-372",
+          "hl_trunc_description": "<em>Developer</em> <em>productivity</em> toolkit with <em>AI</em> workflow <em>experiments</em>."
+        },
+        {
+          "hl_name": "lloyddavid784/market-kingsley-design-569",
+          "hl_trunc_description": "<em>Developer</em> <em>productivity</em> toolkit with <em>AI</em> workflow <em>experiments</em>."
+        },
+        {
+          "hl_name": "onbellcooperl/atlas-first-research-948",
+          "hl_trunc_description": "<em>Developer</em> <em>productivity</em> toolkit with <em>AI</em> workflow <em>experiments</em>."
+        }
+      ]
+    },
+    {
+      "query": "org:Shopify react native",
+      "count": 8,
+      "results": [
+        {
+          "hl_name": "Shopify/flash-list",
+          "hl_trunc_description": "A better list for <em>React</em> <em>Native</em>"
+        },
+        {
+          "hl_name": "Shopify/<em>react</em>-<em>native</em>-performance",
+          "hl_trunc_description": "Performance monitoring for <em>React</em> <em>Native</em> apps"
+        },
+        {
+          "hl_name": "Shopify/<em>react</em>-<em>native</em>-android-auto",
+          "hl_trunc_description": null
+        },
+        {
+          "hl_name": "Shopify/restyle",
+          "hl_trunc_description": "A type-enforced system for building UI components in <em>React</em> <em>Native</em> with TypeScript."
+        },
+        {
+          "hl_name": "Shopify/eng-intern-assessment-<em>react</em>-<em>native</em>",
+          "hl_trunc_description": "A Starter repo for Shopify <em>React</em> <em>Native</em> intern assessments"
+        },
+        {
+          "hl_name": "Shopify/checkout-sheet-kit-<em>react</em>-<em>native</em>",
+          "hl_trunc_description": "Shopify's Checkout Sheet Kit for <em>React</em> <em>Native</em> - simplifying the process of adding checkout to your <em>native</em> apps."
+        },
+        {
+          "hl_name": "Shopify/polaris-viz",
+          "hl_trunc_description": "A collection of <em>React</em> and <em>React</em> <em>native</em> components that compose Shopify's data visualization system"
+        },
+        {
+          "hl_name": "Shopify/example-mobile--storefront--<em>react</em>-<em>native</em>",
+          "hl_trunc_description": "Example code repo for <a href=\"https://shopify.dev/docs/storefronts/mobile\" class=\"Link--inTextBlock\" rel=\"nofollow\">https://shopify.dev/docs/storefronts/mobile</a>"
+        }
+      ]
+    },
+    {
+      "query": "\"React Native\" \"migration\" native",
+      "count": 126,
+      "results": [
+        {
+          "hl_name": "amarjanica/<em>react</em>-<em>native</em>-sqlite-expo-demo",
+          "hl_trunc_description": "<em>React</em> <em>Native</em> Expo app showcasing SQLite integration, database <em>migrations</em>, and web support with AsyncStorage and IndexedDB. Includes integ\u2026"
+        },
+        {
+          "hl_name": "langleyfoxall/<em>react</em>-<em>native</em>-expo-sql-migrations",
+          "hl_trunc_description": null
+        },
+        {
+          "hl_name": "HenryQuan/<em>react</em>-<em>native</em>-kmp-<em>migration</em>",
+          "hl_trunc_description": "<em>React</em> <em>Native</em> to Kotlin Multiplatform <em>Migration</em> by sharing the same logic via Kotlin/JS with ktor &amp; kotlinx serialization"
+        },
+        {
+          "hl_name": "sandipshiwakoti/<em>react</em>-<em>native</em>-package-checker",
+          "hl_trunc_description": "\ud83d\udce6 Website to analyze <em>React</em> <em>Native</em> packages for New Architecture compatibility. Check multiple packages at once, get detailed insights, an\u2026"
+        },
+        {
+          "hl_name": "solomonts-git/Laravel11_with_<em>ReactNative</em>",
+          "hl_trunc_description": "Laravel 11 sanctum API integration with <em>react</em> <em>native</em> with expo, topics such as larvae <em>migration</em>, seeding, factory , <em>react</em> <em>native</em> navigati\u2026"
+        },
+        {
+          "hl_name": "JoaoPauloCMarra/<em>react</em>-<em>native</em>-nitro-storage",
+          "hl_trunc_description": "Fast synchronous storage for <em>React</em> <em>Native</em> and Expo apps. Typed Memory, Disk, and Secure storage with Keychain, Android Keystore, biometri\u2026"
+        },
+        {
+          "hl_name": "dodokw/<em>react</em>-<em>native</em>-nitro-tflite",
+          "hl_trunc_description": "This is an unofficial Nitro Module <em>migration</em> of <em>react</em>-<em>native</em>-fast-tflite"
+        },
+        {
+          "hl_name": "objectpartners-mobile/cordova-to-<em>react</em>-<em>native</em>",
+          "hl_trunc_description": "Presentation slides and examples for demonstrating <em>migration</em> of a mobile app from Cordova to <em>React</em> <em>Native</em>"
+        },
+        {
+          "hl_name": "MarioQuirosLuna/Pokedex-<em>ReactNative</em>",
+          "hl_trunc_description": "Project <em>migration</em> from React to <em>React</em> <em>Native</em>"
+        },
+        {
+          "hl_name": "tolgaberk/<em>react</em>-<em>native</em>-onupdate",
+          "hl_trunc_description": "<em>Migration</em> logic for <em>React</em>-<em>native</em>"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+framework,repository,tasks,source_table,source_page
+Flutter,talawa,12,2,5
+Flutter,zulip-flutter,51,2,5
+Android Native,antennapod,9,2,5
+Android Native,apps-android-commons,10,2,5
+Android Native,element-x-android,68,2,5
+Android Native,medtimer,8,2,5
+Android Native,geto,1,2,5
+Android Native,jerboa,4,2,5
+Android Native,neostumbler,2,2,5
+Android Native,openhab-android,8,2,5
+Android Native,voice,4,2,5
+Android Native,streetcomplete,18,2,5
+Android Native,thunderbird-android,100,2,5
+Android Native,tusky,12,2,5
+Android Native,wordpress-android,84,2,5
+React Native,artsy/eigen,1,2,5
+React Native,expensify/app,2,2,5
+React Native,NMF-earth/nmf-app,11,2,5
+React Native,rocket.chat.reactnative,2,2,5

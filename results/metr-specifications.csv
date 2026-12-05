@@ -1,0 +1,7 @@
+specification,n,developers,effect,cluster_t_ci95_low,cluster_t_ci95_high,inference_df,formula
+published_specification,246,16,0.1883999411634184,0.002501642390759314,0.4087701809537049,15.0,np.log(total) ~ ai_treatment + np.log(predicted_time_no_ai)
+complete_case,230,16,0.20115093450407212,0.011488036838963565,0.4263772925766244,15.0,np.log(total) ~ ai_treatment + np.log(predicted_time_no_ai)
+treatment_group_median_imputation,246,16,0.18656601133779477,-0.000660088873697762,0.40886887793290627,15.0,np.log(total) ~ ai_treatment + np.log(predicted_time_no_ai)
+zero_review_time_for_missing,246,16,0.18220066246138686,-0.00479622863528474,0.4043339128504568,15.0,np.log(total) ~ ai_treatment + np.log(predicted_time_no_ai)
+initial_implementation_only,246,16,0.1982640554239141,-0.020651860737827953,0.4661147440405672,15.0,np.log(total) ~ ai_treatment + np.log(predicted_time_no_ai)
+developer_fixed_effects,246,16,0.1492567478112379,-0.05470489131555408,0.3972261786351459,15.0,np.log(total) ~ ai_treatment + np.log(predicted_time_no_ai) + C(dev_id)
