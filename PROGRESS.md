@@ -1,8 +1,16 @@
 # Progress and handoff
 
-## Checkpoint — December 5, 2026, America/Chicago
+## Checkpoint — December 6, 2026, America/Chicago
 
 Topic: Project 2, generative AI's effect on native versus cross-platform mobile development. User authorized research and GitHub updates to `theraimzhanov/research`. Default deliverable: university-level English report with APA-style references; no rubric or word count supplied.
+
+### Third installment completed — ten additional ideas
+
+- Added `docs/10-ten-additional-research-ideas.md` with ten distinct research questions (I01–I10), hypotheses, experimental designs, primary/secondary outcomes, counterevidence, limits, and feasibility.
+- Added a matching structured idea register; no new experimental results or claims of worldwide novelty.
+- Recommended an interruption-recovery pilot (I10), contract-consistency extension (I01), and read-only dependency-audit fallback (I07).
+- Kept the four-week plan intact: these are alternatives, not ten additional mandatory studies. Existing source records supply motivation; suggested search queries remain unexecuted.
+- Runtime status still reports a restricted network with no custom research domains. No new direct access probe or draft change was necessary to complete the requested ideas.
 
 ### Second installment completed
 
@@ -29,7 +37,7 @@ Topic: Project 2, generative AI's effect on native versus cross-platform mobile 
 3. Retrieve the MobileDev-Bench dataset and matching paper-era run records; distinguish current code from the inspected preprint protocol. Broaden beyond this one mobile benchmark.
 4. Collect first-party migration cases in both directions; do not assume AI motivation.
 5. Confirm paper length/rubric when available, Mac access, human-study feasibility, and any paid-tool budget before original experiments.
-6. Run feasible pilot, then draft and review the final paper over the planned month.
+6. Use the ten-idea shortlist to scope one feasible pilot; confirm its required model/device/human access before execution, then draft and review the paper over the planned month.
 
 ### Network blocker
 

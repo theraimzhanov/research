@@ -2,9 +2,13 @@
 
 University research project based on **Project 2** of the supplied proposal. Working question: **Under what conditions does generative AI change the relative cost and quality of native and cross-platform mobile development?**
 
-**Status: two research installments, December 4–5, 2026. Not a completed paper or systematic review.** Literature access is incomplete, and no original mobile experiments have been run. The proposal's industry-wide migration claim and “over 40%” improvement are hypotheses, not findings.
+**Status: two evidence installments plus ten additional research proposals, December 4–6, 2026. Not a completed paper or systematic review.** Literature access is incomplete, and no original mobile experiments have been run. The proposal's industry-wide migration claim and “over 40%” improvement are hypotheses, not findings.
 
 ## Latest installment
+
+Read the [ten additional research ideas (December 6)](docs/10-ten-additional-research-ideas.md). Each includes a hypothesis, experiment, outcomes, limitations, and feasibility assessment. These are proposals; no new experiments have been run.
+
+## Previous evidence installment
 
 Start with the [December 5 synthesis](docs/05-second-installment.md), then the [METR sensitivity checks](docs/06-metr-sensitivity.md), [mobile benchmark appraisal](docs/07-mobiledev-appraisal.md), [case matrix](docs/08-company-case-matrix.md), and [cost sensitivity analysis](docs/09-cost-sensitivity.md).
 
@@ -23,6 +27,7 @@ Start with the [December 5 synthesis](docs/05-second-installment.md), then the [
 - Reproduced METR's published regression using its released data/code: approximately 18.8% longer completion time with AI allowed in that study. This is **not** a native/cross-platform comparison.
 - Identified mobile-specific evaluation resources, including Flutter's evaluation repository and an experimental independent mobile benchmark.
 - Prepared a falsifiable research design and a month-long work plan.
+- Added ten distinct research proposals and a recommendation for a focused student pilot.
 
 - Added a full MobileDev-Bench preprint appraisal and an arithmetic audit of its published tables (models not rerun).
 - Ran six exploratory METR specifications, 16 leave-one-developer-out fits, and 2,000 developer-cluster bootstrap draws.
@@ -48,4 +53,4 @@ The script downloads two files from the pinned METR commit into ignored `.cache/
 
 English and APA-style references are provisional defaults pending any university rubric. Read sources are separated from unverified leads. No invented participants, measurements, quotations, or citations. Student authors should verify claims, disclose AI assistance according to university policy, and take responsibility for the submitted work.
 
-The initial overnight cutoff was December 4, 2026, 07:00 America/Chicago; work resumed at the user’s request on December 5. No automatic hourly restart has been configured; usage-limit renewal cannot be monitored from this session. The repository provides a durable checkpoint for continuation.
+The initial overnight cutoff was December 4, 2026, 07:00 America/Chicago; work resumed at the user’s request on December 5 and 6. No automatic hourly restart has been configured; usage-limit renewal cannot be monitored from this session. The repository provides a durable checkpoint for continuation.
