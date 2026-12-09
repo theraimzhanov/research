@@ -324,5 +324,66 @@
     ],
     "status": "inspected",
     "limits": "Full preprint main text, results and limitations read; recruitment and task figures visually inspected. Aggregate arithmetic audited only; participant-level data/code and reported intervals not reproduced. Headline is conditional on completion of one standardized task; joint task/survey counts retained separately from task-success estimate. No mobile-framework comparison or broad code-quality evaluation."
+  },
+  {
+    "id": "S17",
+    "author_or_group": "METR",
+    "title": "Public main-branch history of released developer-productivity data and regression",
+    "date": "2025\u20132026",
+    "retrieved": "2026-12-09",
+    "repository": "METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs",
+    "commit": "7ff2d7670235f531dff77eff58355bd77392f396",
+    "history_commits": [
+      "a7fd9c1207323df32ee0f2ab2e933bc71baf4a35",
+      "4f34536e284a864692da5cd2cbd5cab77fc866a3",
+      "3e430372a7658604e260c511da0dcea2410ad7a9",
+      "7ff2d7670235f531dff77eff58355bd77392f396"
+    ],
+    "files": [
+      {
+        "path": "data_complete.csv",
+        "revision": "a7fd9c1207323df32ee0f2ab2e933bc71baf4a35",
+        "url": "https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs/blob/a7fd9c1207323df32ee0f2ab2e933bc71baf4a35/data_complete.csv",
+        "sha256": "27ca55ffb7d6119026cde1ebdc37eb9c5c31d9389593d3c0855560e3c8746d1a"
+      },
+      {
+        "path": "data_complete.csv",
+        "revision": "7ff2d7670235f531dff77eff58355bd77392f396",
+        "url": "https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs/blob/7ff2d7670235f531dff77eff58355bd77392f396/data_complete.csv",
+        "sha256": "1493fc46dc379b15d2c39273fa7a7ee98767ff0d90dea113f300d7338f165746"
+      },
+      {
+        "path": "regression.py",
+        "revision": "7ff2d7670235f531dff77eff58355bd77392f396",
+        "url": "https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs/blob/7ff2d7670235f531dff77eff58355bd77392f396/regression.py",
+        "sha256": "41307fa0b2f617eb815fdaaf41ee18c04fb7332eab118e86c1556154f496afd6"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Non-shallow clone; all four ancestors including pinned main tip audited. Core regression columns unchanged and 16 missing review times in each snapshot. Does not cover unpublished data, private/deleted refs, or reconcile paper count 27. Same study as S1/S15."
+  },
+  {
+    "id": "S18",
+    "author_or_group": "MobileDev-Bench contributors",
+    "title": "MobileDev-Bench released test dataset and dataset card",
+    "date": "n.d.",
+    "retrieved": "2026-12-09",
+    "repository": "https://huggingface.co/datasets/MobileDev-Bench/mobiledev-bench",
+    "commit": "984c521ea2ee6fc2b578fb24e6ff37f0d979472c",
+    "declared_license": "CC BY 4.0",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "https://huggingface.co/datasets/MobileDev-Bench/mobiledev-bench/resolve/984c521ea2ee6fc2b578fb24e6ff37f0d979472c/README.md",
+        "sha256": "334e4d0c3afb38fe76cf4406a0d84c967d031d6b7564979093bc37fc5f663a93"
+      },
+      {
+        "path": "data/test.jsonl",
+        "url": "https://huggingface.co/datasets/MobileDev-Bench/mobiledev-bench/resolve/984c521ea2ee6fc2b578fb24e6ff37f0d979472c/data/test.jsonl",
+        "sha256": "2cb78797ae9d2a52a9f229fdb9b3e8cd5aeb51458f2e88e0ce581351c6a80be3"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Read-only structural/count audit of 407 records; all 19 paper repository counts match. 165 records contain nonstandard NaN, 12 Talawa records lack usable test_command, nested fields mix objects and JSON strings, and four card-described fields are absent. No commands, patches, builds or models executed; paper-era identity, historical harness behavior and per-model denominators unverified."
   }
 ]

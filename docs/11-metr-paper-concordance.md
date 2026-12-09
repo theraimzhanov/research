@@ -66,3 +66,7 @@ The study's activity-label analysis is a subset: 128 initially labeled recording
 The audit checks the released data hash, compares five counts and computes both extreme scenarios. It writes disagreements as findings rather than treating disagreement with a paper as a software failure. It does not fetch or execute PDF content. Existing sensitivity, benchmark arithmetic, cost scenarios and figures were also rerun; see [validation](../results/VALIDATION.md).
 
 For the next pass, inspect a contrasting productivity study such as the already-listed Peng et al. lead, verify its full text and outcomes, and compare study conditions without pooling incompatible effects. A later pass can investigate METR version history and mobile benchmark artifacts. No new evidence from those sources is claimed here.
+
+## December 9 final-pass history follow-up
+
+The [public-history audit](13-artifact-history-and-dataset-audit.md) now checks every ancestor of the pinned main tip. All four snapshots contain 16 missing review times and identical core regression columns; the visible CSV change is auxiliary cleanup. The paper/data discrepancy remains unresolved. This narrows the investigated version history without assuming anything about unpublished records. The contrasting productivity-study follow-up was completed in [pass 2](12-copilot-metr-comparison.md).

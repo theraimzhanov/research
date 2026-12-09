@@ -49,3 +49,7 @@ We did not install this benchmark, invoke models, or run its containers. API spe
 Include the preprint as relevant mobile-repair methodology with limitations. Do not use its pooled rate to estimate human hours saved, compare SwiftUI with Flutter, or infer an AI-driven company migration. Use it to justify workload strata: single/multiple files, source-only/multiple artifacts, UI/lifecycle/permission work, and maintenance versus greenfield features. Our proposed experiment must keep the assistant configuration fixed across stacks and validate both target platforms for cross-platform claims.
 
 Reproduce arithmetic only with `.venv/bin/python analysis/benchmark_audit.py`. Inputs are transparent transcriptions in `sources/extractions/`; no model predictions were generated.
+
+## December 9 artifact follow-up
+
+The released dataset is now retrieved at an immutable Hugging Face revision as S18. All 407 instance IDs are unique and all 19 per-repository counts match Table 2. The [artifact audit](13-artifact-history-and-dataset-audit.md) documents nonstandard NaN values, mixed nested representations and 12 missing Talawa test commands. These are structural findings, not failed model evaluations. Matching paper-era harness/run records and exact per-model denominators remain unresolved; no benchmark models were rerun.

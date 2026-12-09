@@ -2,9 +2,11 @@
 
 University research project based on **Project 2** of the supplied proposal. Working question: **Under what conditions does generative AI change the relative cost and quality of native and cross-platform mobile development?**
 
-**Status: four evidence installments plus ten additional research proposals, December 4–9, 2026. Not a completed paper or systematic review.** Literature access is incomplete, and no original mobile experiments have been run. The proposal's industry-wide migration claim and “over 40%” improvement are hypotheses, not findings.
+**Status: five evidence installments plus ten additional research proposals, December 4–9, 2026. Not a completed paper or systematic review.** Literature access is incomplete, and no original mobile experiments have been run. The proposal's industry-wide migration claim and “over 40%” improvement are hypotheses, not findings.
 
 ## Latest installment
+
+All three requested December 9 passes are complete. Read the [final artifact audit](docs/13-artifact-history-and-dataset-audit.md): METR public history, all 407 released mobile benchmark records, and reproducibility limitations.
 
 Read the [Copilot–METR study comparison (December 9, pass 2)](docs/12-copilot-metr-comparison.md): the positive Copilot trial, an aggregate arithmetic audit, and the measurement/selection differences that prevent a pooled or mobile-stack conclusion.
 
@@ -27,6 +29,7 @@ Start with the [December 5 synthesis](docs/05-second-installment.md), then the [
 
 ## What has actually been done
 
+- Audited METR public main history and a pinned MobileDev-Bench dataset; verified published task counts and recorded structural issues without rerunning models.
 - Retrieved and appraised the Copilot trial, audited its published mean-time arithmetic, and compared its design with METR without pooling effects.
 - Retrieved and appraised the METR full paper, checked its released-data counts, and reproduced two extreme-imputation scenarios.
 - Inspected primary repository documentation at pinned commits; recorded source hashes and limits in [the source register](sources/register.json).
@@ -50,15 +53,18 @@ python3 -m venv .venv
 .venv/bin/python analysis/metr_sensitivity.py
 .venv/bin/python analysis/metr_paper_audit.py
 .venv/bin/python analysis/copilot_summary_audit.py
+.venv/bin/python analysis/metr_history_audit.py
+.venv/bin/python analysis/mobiledev_dataset_audit.py
 .venv/bin/python analysis/benchmark_audit.py
 .venv/bin/python analysis/cost_sensitivity.py
 .venv/bin/python analysis/make_figures.py
+.venv/bin/python -m unittest discover -s analysis -p 'test_*.py' -v
 ```
 
-The script downloads two files from the pinned METR commit into ignored `.cache/`, verifies SHA-256 checksums, runs the authors' regression, and writes [results](results/metr-reproduction.json). The input files and original source code are not republished here. Inspect downloaded code before executing it. Package and Python versions are recorded; this is a reproduction of released analysis, not an independent replication of data collection.
+The reproduction script downloads two files from the pinned METR commit into ignored `.cache/`, verifies SHA-256 checksums, runs the authors' regression, and writes [results](results/metr-reproduction.json). The history audit reads pinned Git objects from a cached clone; the dataset audit retrieves checksum-verified files from a pinned Hugging Face revision and never executes embedded commands or patches. The input files and original source code are not republished here. Inspect downloaded code before executing it. Package and Python versions are recorded; this is a reproduction of released analysis, not an independent replication of data collection.
 
 ## Scope and integrity
 
 English and APA-style references are provisional defaults pending any university rubric. Read sources are separated from unverified leads. No invented participants, measurements, quotations, or citations. Student authors should verify claims, disclose AI assistance according to university policy, and take responsibility for the submitted work.
 
-Work resumed December 9 with three requested passes before 07:00 America/Chicago. See PROGRESS.md for completed work and confirmed scheduling status. The repository provides a durable checkpoint; scheduled work is not evidence of completed work.
+All three requested December 9 passes were completed before 07:00 America/Chicago. See PROGRESS.md for the completion record and remaining research gaps. No additional automatic passes were created.

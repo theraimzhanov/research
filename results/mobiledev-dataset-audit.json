@@ -1,0 +1,370 @@
+{
+  "rows": 407,
+  "unique_instance_ids": 407,
+  "duplicate_instance_ids": [],
+  "unique_repositories": 19,
+  "framework_counts_from_paper_mapping": {
+    "Android Native": 328,
+    "React Native": 16,
+    "Flutter": 63
+  },
+  "language_counts": {
+    "kotlin": 319,
+    "typescript": 16,
+    "dart": 63,
+    "java": 9
+  },
+  "repository_count_comparisons": [
+    {
+      "paper_repository": "talawa",
+      "paper_tasks": 12,
+      "dataset_tasks": 12,
+      "matches": true
+    },
+    {
+      "paper_repository": "zulip-flutter",
+      "paper_tasks": 51,
+      "dataset_tasks": 51,
+      "matches": true
+    },
+    {
+      "paper_repository": "antennapod",
+      "paper_tasks": 9,
+      "dataset_tasks": 9,
+      "matches": true
+    },
+    {
+      "paper_repository": "apps-android-commons",
+      "paper_tasks": 10,
+      "dataset_tasks": 10,
+      "matches": true
+    },
+    {
+      "paper_repository": "element-x-android",
+      "paper_tasks": 68,
+      "dataset_tasks": 68,
+      "matches": true
+    },
+    {
+      "paper_repository": "medtimer",
+      "paper_tasks": 8,
+      "dataset_tasks": 8,
+      "matches": true
+    },
+    {
+      "paper_repository": "geto",
+      "paper_tasks": 1,
+      "dataset_tasks": 1,
+      "matches": true
+    },
+    {
+      "paper_repository": "jerboa",
+      "paper_tasks": 4,
+      "dataset_tasks": 4,
+      "matches": true
+    },
+    {
+      "paper_repository": "neostumbler",
+      "paper_tasks": 2,
+      "dataset_tasks": 2,
+      "matches": true
+    },
+    {
+      "paper_repository": "openhab-android",
+      "paper_tasks": 8,
+      "dataset_tasks": 8,
+      "matches": true
+    },
+    {
+      "paper_repository": "voice",
+      "paper_tasks": 4,
+      "dataset_tasks": 4,
+      "matches": true
+    },
+    {
+      "paper_repository": "streetcomplete",
+      "paper_tasks": 18,
+      "dataset_tasks": 18,
+      "matches": true
+    },
+    {
+      "paper_repository": "thunderbird-android",
+      "paper_tasks": 100,
+      "dataset_tasks": 100,
+      "matches": true
+    },
+    {
+      "paper_repository": "tusky",
+      "paper_tasks": 12,
+      "dataset_tasks": 12,
+      "matches": true
+    },
+    {
+      "paper_repository": "wordpress-android",
+      "paper_tasks": 84,
+      "dataset_tasks": 84,
+      "matches": true
+    },
+    {
+      "paper_repository": "artsy/eigen",
+      "paper_tasks": 1,
+      "dataset_tasks": 1,
+      "matches": true
+    },
+    {
+      "paper_repository": "expensify/app",
+      "paper_tasks": 2,
+      "dataset_tasks": 2,
+      "matches": true
+    },
+    {
+      "paper_repository": "NMF-earth/nmf-app",
+      "paper_tasks": 11,
+      "dataset_tasks": 11,
+      "matches": true
+    },
+    {
+      "paper_repository": "rocket.chat.reactnative",
+      "paper_tasks": 2,
+      "dataset_tasks": 2,
+      "matches": true
+    }
+  ],
+  "strict_json_invalid_records": 165,
+  "strict_json_invalid_instance_ids": [
+    "PalisadoesFoundation__talawa-2481",
+    "PalisadoesFoundation__talawa-2477",
+    "PalisadoesFoundation__talawa-2469",
+    "PalisadoesFoundation__talawa-2466",
+    "PalisadoesFoundation__talawa-2462",
+    "PalisadoesFoundation__talawa-2412",
+    "PalisadoesFoundation__talawa-2350",
+    "PalisadoesFoundation__talawa-2322",
+    "PalisadoesFoundation__talawa-2308",
+    "PalisadoesFoundation__talawa-2230",
+    "PalisadoesFoundation__talawa-2220",
+    "PalisadoesFoundation__talawa-2216",
+    "zulip__zulip-flutter-1952",
+    "zulip__zulip-flutter-1915",
+    "zulip__zulip-flutter-1911",
+    "zulip__zulip-flutter-1887",
+    "zulip__zulip-flutter-1877",
+    "zulip__zulip-flutter-1869",
+    "zulip__zulip-flutter-1863",
+    "zulip__zulip-flutter-1853",
+    "zulip__zulip-flutter-1777",
+    "zulip__zulip-flutter-1744",
+    "zulip__zulip-flutter-1453",
+    "zulip__zulip-flutter-1428",
+    "zulip__zulip-flutter-1400",
+    "zulip__zulip-flutter-1340",
+    "zulip__zulip-flutter-1239",
+    "zulip__zulip-flutter-1112",
+    "zulip__zulip-flutter-833",
+    "zulip__zulip-flutter-706",
+    "zulip__zulip-flutter-589",
+    "commons-app__apps-android-commons-5875",
+    "commons-app__apps-android-commons-5851",
+    "element-hq__element-x-android-5622",
+    "element-hq__element-x-android-5498",
+    "element-hq__element-x-android-5320",
+    "element-hq__element-x-android-5161",
+    "element-hq__element-x-android-4845",
+    "element-hq__element-x-android-4301",
+    "element-hq__element-x-android-4209",
+    "element-hq__element-x-android-4195",
+    "element-hq__element-x-android-3953",
+    "element-hq__element-x-android-3829",
+    "element-hq__element-x-android-3592",
+    "element-hq__element-x-android-3413",
+    "element-hq__element-x-android-3381",
+    "element-hq__element-x-android-3322",
+    "element-hq__element-x-android-3127",
+    "element-hq__element-x-android-2639",
+    "element-hq__element-x-android-2620",
+    "element-hq__element-x-android-2609",
+    "element-hq__element-x-android-2595",
+    "element-hq__element-x-android-2545",
+    "element-hq__element-x-android-2543",
+    "element-hq__element-x-android-2361",
+    "element-hq__element-x-android-2342",
+    "element-hq__element-x-android-2283",
+    "element-hq__element-x-android-2225",
+    "element-hq__element-x-android-2166",
+    "element-hq__element-x-android-2040",
+    "element-hq__element-x-android-2013",
+    "element-hq__element-x-android-1846",
+    "element-hq__element-x-android-1799",
+    "element-hq__element-x-android-1770",
+    "element-hq__element-x-android-1767",
+    "element-hq__element-x-android-1175",
+    "element-hq__element-x-android-1127",
+    "element-hq__element-x-android-867",
+    "element-hq__element-x-android-781",
+    "JackEblan__Geto-167",
+    "LemmyNet__jerboa-1445",
+    "Futsch1__medTimer-125",
+    "Futsch1__medTimer-70",
+    "mjaakko__NeoStumbler-338",
+    "mjaakko__NeoStumbler-127",
+    "openhab__openhab-android-3297",
+    "openhab__openhab-android-3123",
+    "openhab__openhab-android-3021",
+    "streetcomplete__StreetComplete-6152",
+    "thunderbird__thunderbird-android-9831",
+    "thunderbird__thunderbird-android-9818",
+    "thunderbird__thunderbird-android-9759",
+    "thunderbird__thunderbird-android-9705",
+    "thunderbird__thunderbird-android-9642",
+    "thunderbird__thunderbird-android-9628",
+    "thunderbird__thunderbird-android-9509",
+    "thunderbird__thunderbird-android-9481",
+    "thunderbird__thunderbird-android-9469",
+    "thunderbird__thunderbird-android-9423",
+    "thunderbird__thunderbird-android-9398",
+    "thunderbird__thunderbird-android-9360",
+    "thunderbird__thunderbird-android-9299",
+    "thunderbird__thunderbird-android-9279",
+    "thunderbird__thunderbird-android-9268",
+    "thunderbird__thunderbird-android-9182",
+    "thunderbird__thunderbird-android-9150",
+    "thunderbird__thunderbird-android-9130",
+    "thunderbird__thunderbird-android-9030",
+    "thunderbird__thunderbird-android-9026",
+    "thunderbird__thunderbird-android-8999",
+    "thunderbird__thunderbird-android-8889",
+    "thunderbird__thunderbird-android-8547",
+    "thunderbird__thunderbird-android-8306",
+    "thunderbird__thunderbird-android-8176",
+    "thunderbird__thunderbird-android-8166",
+    "thunderbird__thunderbird-android-8107",
+    "thunderbird__thunderbird-android-7569",
+    "thunderbird__thunderbird-android-7403",
+    "thunderbird__thunderbird-android-7377",
+    "thunderbird__thunderbird-android-7365",
+    "thunderbird__thunderbird-android-7340",
+    "thunderbird__thunderbird-android-6946",
+    "thunderbird__thunderbird-android-6624",
+    "thunderbird__thunderbird-android-6600",
+    "thunderbird__thunderbird-android-6588",
+    "thunderbird__thunderbird-android-6555",
+    "thunderbird__thunderbird-android-6482",
+    "thunderbird__thunderbird-android-6435",
+    "thunderbird__thunderbird-android-6424",
+    "thunderbird__thunderbird-android-6360",
+    "thunderbird__thunderbird-android-6263",
+    "thunderbird__thunderbird-android-6043",
+    "thunderbird__thunderbird-android-6041",
+    "thunderbird__thunderbird-android-5812",
+    "tuskyapp__Tusky-4821",
+    "tuskyapp__Tusky-4642",
+    "tuskyapp__Tusky-4152",
+    "tuskyapp__Tusky-3448",
+    "tuskyapp__Tusky-2945",
+    "tuskyapp__Tusky-2713",
+    "PaulWoitaschek__Voice-3112",
+    "PaulWoitaschek__Voice-1839",
+    "wordpress-mobile__WordPress-Android-20925",
+    "wordpress-mobile__WordPress-Android-20586",
+    "wordpress-mobile__WordPress-Android-20564",
+    "wordpress-mobile__WordPress-Android-20477",
+    "wordpress-mobile__WordPress-Android-20153",
+    "wordpress-mobile__WordPress-Android-20130",
+    "wordpress-mobile__WordPress-Android-20090",
+    "wordpress-mobile__WordPress-Android-20077",
+    "wordpress-mobile__WordPress-Android-19996",
+    "wordpress-mobile__WordPress-Android-19860",
+    "wordpress-mobile__WordPress-Android-20947",
+    "wordpress-mobile__WordPress-Android-20940",
+    "wordpress-mobile__WordPress-Android-20103",
+    "wordpress-mobile__WordPress-Android-20094",
+    "wordpress-mobile__WordPress-Android-19834",
+    "wordpress-mobile__WordPress-Android-19801",
+    "wordpress-mobile__WordPress-Android-19790",
+    "wordpress-mobile__WordPress-Android-19773",
+    "wordpress-mobile__WordPress-Android-19730",
+    "wordpress-mobile__WordPress-Android-19721",
+    "wordpress-mobile__WordPress-Android-19656",
+    "wordpress-mobile__WordPress-Android-19603",
+    "wordpress-mobile__WordPress-Android-19597",
+    "wordpress-mobile__WordPress-Android-19593",
+    "wordpress-mobile__WordPress-Android-19590",
+    "wordpress-mobile__WordPress-Android-19585",
+    "wordpress-mobile__WordPress-Android-19577",
+    "wordpress-mobile__WordPress-Android-19574",
+    "wordpress-mobile__WordPress-Android-19547",
+    "wordpress-mobile__WordPress-Android-19509",
+    "wordpress-mobile__WordPress-Android-19424",
+    "wordpress-mobile__WordPress-Android-19112",
+    "wordpress-mobile__WordPress-Android-19059"
+  ],
+  "nonfinite_top_level_values_by_field": {
+    "hints": 153,
+    "test_command": 12
+  },
+  "unusable_test_command_count": 12,
+  "unusable_test_command_instance_ids": [
+    "PalisadoesFoundation__talawa-2481",
+    "PalisadoesFoundation__talawa-2477",
+    "PalisadoesFoundation__talawa-2469",
+    "PalisadoesFoundation__talawa-2466",
+    "PalisadoesFoundation__talawa-2462",
+    "PalisadoesFoundation__talawa-2412",
+    "PalisadoesFoundation__talawa-2350",
+    "PalisadoesFoundation__talawa-2322",
+    "PalisadoesFoundation__talawa-2308",
+    "PalisadoesFoundation__talawa-2230",
+    "PalisadoesFoundation__talawa-2220",
+    "PalisadoesFoundation__talawa-2216"
+  ],
+  "nested_field_storage_types": {
+    "base": {
+      "dict": 38,
+      "str": 369
+    },
+    "resolved_issues": {
+      "list": 38,
+      "str": 369
+    },
+    "issue_urls": {
+      "list": 38,
+      "str": 369
+    },
+    "n2p_tests": {
+      "dict": 38,
+      "str": 369
+    },
+    "f2p_tests": {
+      "dict": 38,
+      "str": 369
+    },
+    "p2p_tests": {
+      "dict": 38,
+      "str": 369
+    },
+    "s2p_tests": {
+      "dict": 38,
+      "str": 369
+    }
+  },
+  "nested_decode_errors": [],
+  "invalid_base_sha_instance_ids": [],
+  "no_recorded_f2p_or_n2p_instance_ids": [],
+  "card_described_fields_absent_from_all_records": [
+    "fixed_tests",
+    "run_result",
+    "test_patch_result",
+    "fix_patch_result"
+  ],
+  "nonempty_fix_patches": 407,
+  "nonempty_test_patches": 407,
+  "source_id": "S18",
+  "dataset_revision": "984c521ea2ee6fc2b578fb24e6ff37f0d979472c",
+  "artifact_sha256": {
+    "data/test.jsonl": "2cb78797ae9d2a52a9f229fdb9b3e8cd5aeb51458f2e88e0ce581351c6a80be3",
+    "README.md": "334e4d0c3afb38fe76cf4406a0d84c967d031d6b7564979093bc37fc5f663a93"
+  },
+  "paper_table_sha256": "d295beaaa1083f05ec872a14ebcc9b6177cc3d3c5ad5617696e9bfe45aa499fc",
+  "scope": "Artifact structure and paper-count concordance only; no builds, containers, patches, embedded commands or model predictions executed",
+  "interpretation": "Counts match the paper but do not establish paper-era identity or reproduce model scores. Stored test-transition maps are source claims, not independently rerun results."
+}

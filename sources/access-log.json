@@ -73,5 +73,15 @@
     "retrieved": "2026-12-09",
     "url": "https://arxiv.org/pdf/2302.06590v1",
     "result": "HTTP download succeeded. Versioned PDF and unversioned 2302.06590 download have identical SHA-256; full main text/results/limitations inspected, Figures 1 and 4 rendered and visually checked. Registered as S16. No participant records retrieved."
+  },
+  {
+    "retrieved": "2026-12-09",
+    "url": "https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs",
+    "result": "Connected GitHub commit search plus full non-shallow HTTPS clone succeeded. Audited all four ancestors of pinned main 7ff2d7670235f531dff77eff58355bd77392f396. Two CSV byte versions, unchanged core regression fields, 16 missing review times in each."
+  },
+  {
+    "retrieved": "2026-12-09",
+    "url": "https://huggingface.co/api/datasets/MobileDev-Bench/mobiledev-bench",
+    "result": "Public metadata retrieved; SHA 984c521ea2ee6fc2b578fb24e6ff37f0d979472c, ungated, inventory .gitattributes/README.md/data/test.jsonl. Downloaded card and test JSONL at that immutable revision and verified hashes. Structural/count audit only, no benchmark execution."
   }
 ]

@@ -1,0 +1,96 @@
+{
+  "source_id": "S17",
+  "repository": "https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs.git",
+  "pinned_tip": "7ff2d7670235f531dff77eff58355bd77392f396",
+  "scope": "All ancestors of the pinned main tip, including that tip; not all historical/private/deleted refs",
+  "snapshots": [
+    {
+      "commit": "a7fd9c1207323df32ee0f2ab2e933bc71baf4a35",
+      "committed_at": "2025-07-19T01:01:54Z",
+      "subject": "Sync codebase",
+      "csv_sha256": "27ca55ffb7d6119026cde1ebdc37eb9c5c31d9389593d3c0855560e3c8746d1a",
+      "regression_sha256": "41307fa0b2f617eb815fdaaf41ee18c04fb7332eab118e86c1556154f496afd6",
+      "columns": [
+        "dev_id",
+        "issue_id",
+        "predicted_time_no_ai",
+        "predicted_time_ai_allowed",
+        "Prior Task Exposure (1-5)",
+        "External Resource Needs (1-3)",
+        "ai_treatment",
+        "initial_implementation_time",
+        "post_review_implementation_time"
+      ],
+      "rows": 246,
+      "missing_post_review_times": 16,
+      "core_regression_columns_identical_to_first_release": true
+    },
+    {
+      "commit": "4f34536e284a864692da5cd2cbd5cab77fc866a3",
+      "committed_at": "2025-07-19T01:04:31Z",
+      "subject": "Sync codebase",
+      "csv_sha256": "27ca55ffb7d6119026cde1ebdc37eb9c5c31d9389593d3c0855560e3c8746d1a",
+      "regression_sha256": "41307fa0b2f617eb815fdaaf41ee18c04fb7332eab118e86c1556154f496afd6",
+      "columns": [
+        "dev_id",
+        "issue_id",
+        "predicted_time_no_ai",
+        "predicted_time_ai_allowed",
+        "Prior Task Exposure (1-5)",
+        "External Resource Needs (1-3)",
+        "ai_treatment",
+        "initial_implementation_time",
+        "post_review_implementation_time"
+      ],
+      "rows": 246,
+      "missing_post_review_times": 16,
+      "core_regression_columns_identical_to_first_release": true
+    },
+    {
+      "commit": "3e430372a7658604e260c511da0dcea2410ad7a9",
+      "committed_at": "2025-07-21T15:26:56Z",
+      "subject": "Sync codebase",
+      "csv_sha256": "1493fc46dc379b15d2c39273fa7a7ee98767ff0d90dea113f300d7338f165746",
+      "regression_sha256": "41307fa0b2f617eb815fdaaf41ee18c04fb7332eab118e86c1556154f496afd6",
+      "columns": [
+        "dev_id",
+        "issue_id",
+        "predicted_time_no_ai",
+        "predicted_time_ai_allowed",
+        "prior_task_exposure_1_to_5",
+        "external_resource_needs_1_to_3",
+        "ai_treatment",
+        "initial_implementation_time",
+        "post_review_implementation_time"
+      ],
+      "rows": 246,
+      "missing_post_review_times": 16,
+      "core_regression_columns_identical_to_first_release": true
+    },
+    {
+      "commit": "7ff2d7670235f531dff77eff58355bd77392f396",
+      "committed_at": "2026-02-23T14:18:32-08:00",
+      "subject": "Silly sign flip in README (#3)",
+      "csv_sha256": "1493fc46dc379b15d2c39273fa7a7ee98767ff0d90dea113f300d7338f165746",
+      "regression_sha256": "41307fa0b2f617eb815fdaaf41ee18c04fb7332eab118e86c1556154f496afd6",
+      "columns": [
+        "dev_id",
+        "issue_id",
+        "predicted_time_no_ai",
+        "predicted_time_ai_allowed",
+        "prior_task_exposure_1_to_5",
+        "external_resource_needs_1_to_3",
+        "ai_treatment",
+        "initial_implementation_time",
+        "post_review_implementation_time"
+      ],
+      "rows": 246,
+      "missing_post_review_times": 16,
+      "core_regression_columns_identical_to_first_release": true
+    }
+  ],
+  "unique_csv_versions": 2,
+  "unique_regression_versions": 1,
+  "all_core_regression_columns_unchanged": true,
+  "interpretation": "The visible main history does not reconcile the paper's 27 missing review times with 16 in released CSVs. No claim about unpublished/pre-release records."
+}

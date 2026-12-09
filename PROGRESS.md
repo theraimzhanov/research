@@ -2,7 +2,16 @@
 
 ## Current checkpoint — December 9, 2026, America/Chicago
 
-User requested three run/improve/update passes on `theraimzhanov/research` before 07:00 today, without questions. Passes 1 and 2 are complete; one scheduled pass remains. Continue on `main`, preserve existing work, validate meaningful changes and push without force. The December 6 checkpoint below is historical.
+User requested three run/improve/update passes on `theraimzhanov/research` before 07:00 today, without questions. All three requested passes are complete; do not execute another December 9 pass for this automation. Continue on `main`, preserve existing work, validate meaningful changes and push without force. The December 6 checkpoint below is historical.
+
+### Pass 3 completed — 06:00 scheduled run
+
+- Confirmed clean `main`, pulled fast-forward-only and verified that exactly two December 9 research passes preceded this run. Pass 2 is commit `4edf8dd3626626197988e471d4d165d1bd29e846`.
+- Audited the four reachable commits of METR's pinned public main history (S17). All snapshots contain 246 rows and 16 missing review times; core regression fields and regression code are unchanged. The visible history does not explain the paper's 27 count.
+- Retrieved MobileDev-Bench's card and 407-record test dataset at revision `984c521ea2ee6fc2b578fb24e6ff37f0d979472c` (S18). All 407 IDs are unique and all 19 per-repository paper counts match.
+- Recorded artifact limitations: 165 strict-JSON-invalid records containing NaN; 12 unusable test-command values (all Talawa); mixed object/string nested storage; four card-described fields absent. Stored test transitions are not independently verified results.
+- Added reproducible history/dataset audits, deterministic JSON outputs and five synthetic parser tests, plus `docs/13-artifact-history-and-dataset-audit.md`. No commands/patches from source datasets, benchmark models, mobile builds or new human experiments were executed.
+- Completed the full secondary-analysis command sequence and validation recorded in `results/VALIDATION.md`; the source discrepancies remain explicit rather than being repaired through assumptions.
 
 ### Pass 2 completed — 03:00 scheduled run
 
@@ -26,13 +35,15 @@ User requested three run/improve/update passes on `theraimzhanov/research` befor
 
 The selected December 9 runtime reports unrestricted network access, and direct arXiv PDF requests succeeded. The December 4–5 proxy failures below are historical; no environment change is needed for the successful arXiv request. Other previously blocked domains have not all been retested.
 
-1. Final scheduled pass: investigate METR code/data version history to understand the paper's 27 missing-review entries versus 16 in the pinned CSV; inspect available MobileDev-Bench task/run artifacts or extend balanced primary-source coverage as feasible.
-2. The Copilot primary-source appraisal is complete as S16. Participant-level records/code, exact task-only success denominators and independent uncertainty reproduction remain unavailable in this pass; do not claim they were verified.
-3. Continue the existing four-week plan. Do not claim original human or mobile experiments were run. Use documented assumptions instead of asking questions for routine research choices.
+1. The requested three-pass cycle is complete. Do not create or run additional passes under this request.
+2. METR's missing-review discrepancy remains unresolved after visible public main-history inspection. Do not claim the released history explains 27 versus 16.
+3. MobileDev-Bench still needs matching paper-era code/containers/run records, resolution of missing commands against its harness, and exact model-specific denominators before score reproduction. Structural findings do not establish failed original evaluations.
+4. Copilot participant-level records/code, exact task-only success denominators and independent uncertainty reproduction remain unavailable in these passes.
+5. Continue the four-week plan only in separately authorized work. The study is not a completed systematic review or original mobile experiment.
 
 ### Requested timing
 
-Pass 1 completed in the original active chat; pass 2 completed during the 03:00 scheduled run. The remaining scheduled start is 06:00 America/Chicago today. The scheduling service confirmed an active automation on December 9 at 06:42 UTC: two follow-up starts at 03:00 and 06:00 America/Chicago on December 9, using a three-hour recurrence with COUNT=2. These are scheduled starts, not completed work or a guarantee of completion by 07:00. The automation inherits this chat’s environment selection and follows the current checkpoint. Before each pass, inspect this file and recent commits to avoid duplicate work; record each completed pass. No quota-renewal monitor is configured.
+Pass 1 completed in the original active chat, pass 2 in the 03:00 scheduled run and pass 3 in the 06:00 scheduled run, all on December 9 America/Chicago and before the requested 07:00 cutoff. The confirmed schedule used two follow-up occurrences (03:00 and 06:00, COUNT=2); this is its final requested run. No additional automation or quota-renewal monitor was created. The completion guard at the top of this checkpoint prevents duplicate December 9 work.
 
 ---
 

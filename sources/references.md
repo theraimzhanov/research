@@ -116,3 +116,15 @@ Evidence boundary: Full PDF retrieved; relevant methods, results, empirical stra
 Peng, S., Kalliamvakou, E., Cihon, P., & Demirer, M. (2023). *The impact of AI on developer productivity: Evidence from GitHub Copilot* (arXiv:2302.06590v1) [Preprint]. arXiv. https://arxiv.org/abs/2302.06590v1
 
 Evidence boundary: Full preprint main text, results and limitations read; Figures 1 and 4 visually inspected. Published aggregate means reproduce the rounded 55.8% time reduction among completers. No participant-level reproduction, independent confidence-interval calculation, mobile-stack comparison or broad code-quality evaluation. See the [study comparison](../docs/12-copilot-metr-comparison.md) for selection, denominator and measurement limitations.
+
+### S17
+
+METR. (2025–2026). *Public history of Measuring-Early-2025-AI-on-Exp-OSS-Devs* [Repository history through pinned main commit]. GitHub. https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs/commits/7ff2d7670235f531dff77eff58355bd77392f396/
+
+Evidence boundary: Four reachable main-history snapshots audited in a non-shallow clone. Core regression fields and 16 missing review times are unchanged across the visible releases. Does not resolve the paper's 27 count or inspect unpublished records. This is provenance for S1/S15, not an independent study.
+
+### S18
+
+MobileDev-Bench contributors. (n.d.). *MobileDev-Bench* [Dataset and dataset card, revision 984c521ea2ee6fc2b578fb24e6ff37f0d979472c]. Hugging Face. https://huggingface.co/datasets/MobileDev-Bench/mobiledev-bench/tree/984c521ea2ee6fc2b578fb24e6ff37f0d979472c
+
+Evidence boundary: Pinned card and 407 task records inspected; 19 paper repository counts match. Structural issues and missing command values are recorded in the [artifact audit](../docs/13-artifact-history-and-dataset-audit.md). No builds/models rerun, no paper-era identity established, and no per-model prediction denominators reproduced. The card declares CC BY 4.0.

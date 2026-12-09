@@ -1,3 +1,15 @@
+# Validation — December 9, 2026, final pass
+
+- All nine analysis commands in README completed successfully in the existing pinned Python 3.12.14 environment: METR reproduction, sensitivity and paper audit; Copilot aggregate audit; METR history and MobileDev-Bench dataset audits; benchmark-table arithmetic; hypothetical cost sensitivity; and figure generation.
+- Five synthetic dataset-parser tests passed: native/string nested storage, nonstandard NaN diagnosis, duplicate/missing-transition records, malformed nested JSON/blank commands, and rejection of unmapped repositories.
+- METR history audit verified the pinned CSV hash and read all four reachable main-history snapshots from a non-shallow clone. All retain 246 rows and 16 missing review times, with unchanged core model columns and identical regression code.
+- Dataset audit verified pinned card/data hashes, 407 unique IDs, 19 matching repository counts, framework totals, base SHA syntax and patch presence. Findings include 165 records with nonstandard NaN, 12 unusable test commands, mixed nested representation and four absent card-described fields. Findings are retained, not treated as passing execution tests.
+- `pip check` passed. Source/result JSON, unique source IDs, artifact/source hash agreement, local Markdown file links and `git diff --check` passed. Previously committed numerical outputs and figures are unchanged apart from run timestamps.
+
+Original raw datasets remain in ignored cache. No dataset command/patch, mobile build, container or model evaluation was executed. Syntax/count checks do not establish that base commits are buildable, tests pass, or paper-era model scores are reproducible. The METR missingness discrepancy and benchmark execution/denominator gaps remain open.
+
+---
+
 # Validation — December 9, 2026, second pass
 
 - Retrieved the versioned Copilot paper (S16); its PDF hash matches the source register and manual extraction. Figures 1 and 4 were rendered and visually inspected for task scope and compensation.
