@@ -63,5 +63,10 @@
     "retrieved": "2026-12-05",
     "url": "https://api.openalex.org/works?search=AI%20mobile%20development&per-page=5",
     "result": "Proxy tunnel 403 Forbidden; content not read; runtime custom-domain list still empty"
+  },
+  {
+    "retrieved": "2026-12-09",
+    "url": "https://arxiv.org/pdf/2507.09089v2",
+    "result": "HTTP download succeeded on current unrestricted runtime; versioned PDF matches unversioned download SHA-256. Full PDF retrieved; selected methods/results/appendix sections inspected as S15. Earlier access failures remain historical records."
   }
 ]

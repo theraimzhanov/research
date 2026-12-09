@@ -1,3 +1,18 @@
+# Validation — December 9, 2026, first pass
+
+Executed with Python 3.12.14 and the existing pinned requirements in a fresh project virtual environment:
+
+- All five existing analysis scripts completed successfully: exact METR reproduction, six sensitivity specifications/16 developer omissions/2,000 seeded bootstrap draws, eight benchmark table rows, 144 cost scenarios, and three figures.
+- The regenerated numeric results and PNG figures match the previously committed artifacts; only run timestamps changed in the existing result files.
+- `analysis/metr_paper_audit.py` verified the pinned data hash, compared five paper/data counts, and computed two extreme imputations while checking that observed review times were unchanged. Four counts agree; missing-review count disagreement is retained as an evidence finding (27 in paper, 16 in CSV).
+- Extreme-imputation effects are 14.1954% and 22.9422%, consistent with the paper's rounded pair of 14% and 23%. This does not establish why missingness counts differ.
+- `pip check` found no broken requirements. No dependency changes were needed.
+- Source/extraction/result JSON parsed; source IDs are unique; repository-local Markdown file links resolve; `git diff --check` passed.
+
+The METR versioned PDF was retrieved and its relevant methods/results/appendices inspected as S15. Original participant records and recordings were not audited. No MobileDev-Bench models, original mobile experiment, or new human study were run. The paper/data discrepancy remains unresolved.
+
+---
+
 # Validation — second installment, December 5, 2026
 
 Executed successfully in the project Python 3.12 environment:

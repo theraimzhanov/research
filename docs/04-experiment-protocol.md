@@ -1,6 +1,6 @@
 # Proposed experiment and cost model
 
-**Not executed.** The only executed analysis so far is the METR secondary reproduction. This protocol requires pilot calibration and supervisor review before data collection.
+**Not executed.** Executed work consists of secondary analyses, published-table audits and hypothetical cost calculations; no original mobile experiment has been run. This protocol requires pilot calibration and supervisor review before data collection.
 
 ## Fair comparison
 
@@ -54,3 +54,7 @@ Use a sensitivity grid rather than one assumed percentage. Vary baseline effort,
 ## Data and ethics
 
 Use public or consented tasks, keep credentials and personal data out of prompts/logs, record relevant licensing, and disclose model use. Store anonymized task-level logs and an audit trail. Grade security issues with explicit criteria; do not assume generated code is secure because it compiles.
+
+## Protocol clarification after full-paper review — December 9
+
+The [METR paper appraisal](11-metr-paper-concordance.md) motivates additional recordkeeping: collect task definitions and no-AI forecasts before randomization; save assignment deviations and actual AI use separately; distinguish self-reported time from observed time; freeze missing-data counts; and specify covariance estimators, reference distributions and bootstrap stages. Analyze assigned availability as the primary treatment. Keep participant exclusions, task failures and recording-quality exclusions separately auditable. These are proposed procedures, not completed study activities.

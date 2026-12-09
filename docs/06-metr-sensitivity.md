@@ -2,9 +2,9 @@
 
 ## Scope
 
-This analysis extends the exact reproduction from installment 1. The source remains the checksum-verified CSV at S1's pinned commit. These specifications were selected **after seeing the published estimate**, so they are exploratory, not preregistered robustness criteria. The full paper remains inaccessible; we do not claim to duplicate its complete sensitivity appendix.
+This analysis extends the exact reproduction from installment 1. The source remains the checksum-verified CSV at S1's pinned commit. These specifications were selected **after seeing the published estimate**, so they are exploratory, not preregistered robustness criteria. At the December 5 analysis, the full paper was inaccessible. It was inspected on December 9; see the [paper/release concordance](11-metr-paper-concordance.md). These exploratory checks do not duplicate its complete sensitivity appendix.
 
-All models below regress log completion time on AI assignment and log predicted no-AI time. The final row additionally includes developer fixed effects. Positive effects mean longer completion time with AI allowed. Confidence intervals use developer-clustered standard errors with a t reference distribution and 15 degrees of freedom, unlike the original script's normal-reference intervals. Imputation uncertainty is not fully propagated by these regression intervals.
+All models below regress log completion time on AI assignment and log predicted no-AI time. The final row additionally includes developer fixed effects. Positive effects mean longer completion time with AI allowed. Confidence intervals use developer-clustered standard errors with a t reference distribution and 15 degrees of freedom, unlike the original script's normal-reference intervals. The paper v2 default is HC3 with a normal reference distribution; our clustered-t intervals are an exploratory alternative. Imputation uncertainty is not fully propagated by these regression intervals.
 
 | Specification | Tasks | Adjusted time effect | Exploratory 95% clustered-t interval |
 |---|---:|---:|---:|

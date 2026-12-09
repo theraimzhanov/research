@@ -1,0 +1,16 @@
+{
+  "source_id": "S15",
+  "version": "arXiv:2507.09089v2",
+  "paper_sha256": "3e18d9e097a3163dbae662e8b7c68ace0510be433891994b136ae7730beab25c",
+  "extraction_method": "Manual extraction from PDF text; section and printed page locators retained. Not an independent verification of study records.",
+  "claims": {
+    "issues": {"value": 246, "locator": "Abstract, p. 1"},
+    "developers": {"value": 16, "locator": "Abstract, p. 1"},
+    "ai_allowed_issues": {"value": 136, "locator": "Section 3, p. 8"},
+    "ai_disallowed_issues": {"value": 110, "locator": "Section 3, p. 8"},
+    "missing_post_review_times": {"value": 27, "locator": "Section C.3.4, p. 27"},
+    "rounded_time_increase_percent": {"value": 19, "locator": "Abstract, p. 1; Section 3, p. 8"},
+    "default_covariance": {"value": "HC3", "locator": "Section D.2, p. 28"},
+    "extreme_imputation_reported_percent_sorted": {"value": [14, 23], "locator": "Section C.3.4, p. 27; reported as an unordered pair here, because scenario-to-estimate mapping is not inferred"}
+  }
+}

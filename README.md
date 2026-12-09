@@ -2,11 +2,13 @@
 
 University research project based on **Project 2** of the supplied proposal. Working question: **Under what conditions does generative AI change the relative cost and quality of native and cross-platform mobile development?**
 
-**Status: two evidence installments plus ten additional research proposals, December 4–6, 2026. Not a completed paper or systematic review.** Literature access is incomplete, and no original mobile experiments have been run. The proposal's industry-wide migration claim and “over 40%” improvement are hypotheses, not findings.
+**Status: three evidence installments plus ten additional research proposals, December 4–9, 2026. Not a completed paper or systematic review.** Literature access is incomplete, and no original mobile experiments have been run. The proposal's industry-wide migration claim and “over 40%” improvement are hypotheses, not findings.
 
 ## Latest installment
 
-Read the [ten additional research ideas (December 6)](docs/10-ten-additional-research-ideas.md). Each includes a hypothesis, experiment, outcomes, limitations, and feasibility assessment. These are proposals; no new experiments have been run.
+Read the [December 9 METR full-paper appraisal and release audit](docs/11-metr-paper-concordance.md): all existing analyses rerun, paper methods verified, and discrepancies recorded.
+
+The [ten additional research ideas (December 6)](docs/10-ten-additional-research-ideas.md) each include a hypothesis, experiment, outcomes, limitations, and feasibility assessment. These are proposals; no new experiments have been run.
 
 ## Previous evidence installment
 
@@ -23,6 +25,7 @@ Start with the [December 5 synthesis](docs/05-second-installment.md), then the [
 
 ## What has actually been done
 
+- Retrieved and appraised the METR full paper, checked its released-data counts, and reproduced two extreme-imputation scenarios.
 - Inspected primary repository documentation at pinned commits; recorded source hashes and limits in [the source register](sources/register.json).
 - Reproduced METR's published regression using its released data/code: approximately 18.8% longer completion time with AI allowed in that study. This is **not** a native/cross-platform comparison.
 - Identified mobile-specific evaluation resources, including Flutter's evaluation repository and an experimental independent mobile benchmark.
@@ -42,6 +45,7 @@ python3 -m venv .venv
 .venv/bin/pip install -r analysis/requirements.txt
 .venv/bin/python analysis/reproduce_metr.py
 .venv/bin/python analysis/metr_sensitivity.py
+.venv/bin/python analysis/metr_paper_audit.py
 .venv/bin/python analysis/benchmark_audit.py
 .venv/bin/python analysis/cost_sensitivity.py
 .venv/bin/python analysis/make_figures.py
@@ -53,4 +57,4 @@ The script downloads two files from the pinned METR commit into ignored `.cache/
 
 English and APA-style references are provisional defaults pending any university rubric. Read sources are separated from unverified leads. No invented participants, measurements, quotations, or citations. Student authors should verify claims, disclose AI assistance according to university policy, and take responsibility for the submitted work.
 
-The initial overnight cutoff was December 4, 2026, 07:00 America/Chicago; work resumed at the user’s request on December 5 and 6. No automatic hourly restart has been configured; usage-limit renewal cannot be monitored from this session. The repository provides a durable checkpoint for continuation.
+Work resumed December 9 with three requested passes before 07:00 America/Chicago. See PROGRESS.md for completed work and confirmed scheduling status. The repository provides a durable checkpoint; scheduled work is not evidence of completed work.

@@ -25,7 +25,7 @@
       }
     ],
     "status": "inspected",
-    "limits": "Released data and core analysis; reproduced locally. Full paper not read. No native/cross-platform comparison."
+    "limits": "Released data and core analysis; reproduced locally. Full paper separately inspected as S15 on December 9; preserve paper/data differences. No native/cross-platform comparison."
   },
   {
     "id": "S2",
@@ -66,7 +66,7 @@
   {
     "id": "S4",
     "author_or_group": "React Native contributors",
-    "title": "React Native 0.85 — New Animation Backend, New Jest Preset Package",
+    "title": "React Native 0.85 \u2014 New Animation Backend, New Jest Preset Package",
     "date": "2026-04-07",
     "retrieved": "2026-12-04",
     "repository": "facebook/react-native-website",
@@ -84,7 +84,7 @@
   {
     "id": "S5",
     "author_or_group": "React Native contributors",
-    "title": "React Native 0.79 — Faster tooling, faster startup and much more",
+    "title": "React Native 0.79 \u2014 Faster tooling, faster startup and much more",
     "date": "2025-04-08",
     "retrieved": "2026-12-04",
     "repository": "facebook/react-native-website",
@@ -102,7 +102,7 @@
   {
     "id": "S6",
     "author_or_group": "Flutter contributors",
-    "title": "evals: Evaluation framework for testing AI agents’ ability to write Dart and Flutter code",
+    "title": "evals: Evaluation framework for testing AI agents\u2019 ability to write Dart and Flutter code",
     "date": "n.d.",
     "retrieved": "2026-12-04",
     "repository": "flutter/evals",
@@ -290,5 +290,22 @@
     ],
     "status": "inspected",
     "limits": "Explains shared C++ with platform-specific Java/Objective-C and says Dropbox no longer maintains this repo. Neither app migration nor AI motivation established."
+  },
+  {
+    "id": "S15",
+    "author_or_group": "Becker, J., Rush, N., Barnes, B., & Rein, D.",
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "date": "2025-07-25",
+    "retrieved": "2026-12-09",
+    "version": "arXiv:2507.09089v2",
+    "files": [
+      {
+        "path": "2507.09089v2.pdf",
+        "url": "https://arxiv.org/pdf/2507.09089v2",
+        "sha256": "3e18d9e097a3163dbae662e8b7c68ace0510be433891994b136ae7730beab25c"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Full PDF retrieved; methods, results, empirical strategy, missingness sensitivity and participant exclusions inspected. Not an independent audit of original records. Paper reports 27 missing review times versus 16 in S1 pinned CSV; cause unresolved. No native/cross-platform comparison."
   }
 ]

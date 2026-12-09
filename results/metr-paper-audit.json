@@ -1,0 +1,63 @@
+{
+  "source_ids": [
+    "S1",
+    "S15"
+  ],
+  "data_commit": "7ff2d7670235f531dff77eff58355bd77392f396",
+  "data_sha256": "1493fc46dc379b15d2c39273fa7a7ee98767ff0d90dea113f300d7338f165746",
+  "paper_extraction_sha256": "74cfd7785b5402f9abe2f7a8a374b28d66179b38d08fda5d7819634212546074",
+  "count_comparisons": [
+    {
+      "measure": "issues",
+      "paper": 246,
+      "released_data": 246,
+      "matches": true,
+      "paper_locator": "Abstract, p. 1"
+    },
+    {
+      "measure": "developers",
+      "paper": 16,
+      "released_data": 16,
+      "matches": true,
+      "paper_locator": "Abstract, p. 1"
+    },
+    {
+      "measure": "ai_allowed_issues",
+      "paper": 136,
+      "released_data": 136,
+      "matches": true,
+      "paper_locator": "Section 3, p. 8"
+    },
+    {
+      "measure": "ai_disallowed_issues",
+      "paper": 110,
+      "released_data": 110,
+      "matches": true,
+      "paper_locator": "Section 3, p. 8"
+    },
+    {
+      "measure": "missing_post_review_times",
+      "paper": 27,
+      "released_data": 16,
+      "matches": false,
+      "paper_locator": "Section C.3.4, p. 27"
+    }
+  ],
+  "released_data_extreme_imputation_scenarios": [
+    {
+      "scenario": "missing_review_60min_no_ai_0min_ai",
+      "imputed_rows": 16,
+      "adjusted_time_effect": 0.14195402842207627
+    },
+    {
+      "scenario": "missing_review_0min_no_ai_60min_ai",
+      "imputed_rows": 16,
+      "adjusted_time_effect": 0.22942185734984738
+    }
+  ],
+  "paper_reported_extreme_effects_percent_sorted": [
+    14,
+    23
+  ],
+  "interpretation": "Counts disagree for missing review time. Do not infer the cause or claim exact reproduction of the paper sensitivity appendix. Scenarios are diagnostics, not bounds or confidence intervals."
+}

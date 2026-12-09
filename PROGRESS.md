@@ -1,5 +1,31 @@
 # Progress and handoff
 
+## Current checkpoint — December 9, 2026, America/Chicago
+
+User requested three run/improve/update passes on `theraimzhanov/research` before 07:00 today, without questions. This is pass 1. Continue on `main`, preserve existing work, validate meaningful changes and push without force. The December 6 checkpoint below is historical.
+
+### Pass 1 completed locally
+
+- Installed the existing pinned dependencies in a fresh Python 3.12.14 virtual environment and reran all five existing scripts successfully. Existing numeric outputs and figures reproduce; run timestamps are refreshed.
+- Retrieved METR paper arXiv:2507.09089v2 directly, verified its versioned PDF hash and inspected relevant methods, results, sensitivity, empirical strategy and participant exclusions. Registered it as S15; S1 remains the released code/data source for the same study.
+- Added `docs/11-metr-paper-concordance.md`, a structured extraction, and `analysis/metr_paper_audit.py` with output in `results/metr-paper-audit.json`.
+- Confirmed sample/treatment counts and the rounded headline effect; documented paper missing-review count 27 versus released CSV count 16. Both extreme-imputation estimates round to the paper's 14% and 23%; the count discrepancy is still unresolved.
+- Distinguished paper-default HC3 normal inference from our exploratory clustered-t intervals and developer-only bootstrap. Updated the experiment protocol and current bibliography/access status.
+
+### Current access and next steps
+
+The selected December 9 runtime reports unrestricted network access, and direct arXiv PDF requests succeeded. The December 4–5 proxy failures below are historical; no environment change is needed for the successful arXiv request. Other previously blocked domains have not all been retested.
+
+1. Next pass: retrieve and critically inspect the contrasting productivity study at the existing lead `https://arxiv.org/abs/2302.06590`; verify version, authors, task, participants, exclusions and outcome definitions. Compare settings with METR, without treating them as mobile-stack comparisons or pooling incompatible outcomes.
+2. Later pass: investigate the METR code/data version history to understand missing-review counts; inspect available MobileDev-Bench task/run artifacts or extend balanced primary-source coverage as feasible.
+3. Continue the existing four-week plan. Do not claim original human or mobile experiments were run. Use documented assumptions instead of asking questions for routine research choices.
+
+### Requested timing
+
+Pass 1 runs in this active chat. The requested follow-up times are 03:00 and 06:00 America/Chicago on December 9, with a two-occurrence schedule ending before 07:00. Scheduling confirmation is pending; do not treat future passes as completed. No quota-renewal monitor is configured.
+
+---
+
 ## Checkpoint — December 6, 2026, America/Chicago
 
 Topic: Project 2, generative AI's effect on native versus cross-platform mobile development. User authorized research and GitHub updates to `theraimzhanov/research`. Default deliverable: university-level English report with APA-style references; no rubric or word count supplied.

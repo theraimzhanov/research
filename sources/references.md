@@ -1,6 +1,6 @@
 # References and retrieval status
 
-APA-style working references. Corporate/group attribution refers to the inspected repository material, not an assertion about paper authorship. Verify individual article authors and final publication metadata for the submission. Access dates: December 4–5, 2026 (recorded per source). Immutable GitHub snapshots were read; linked public websites were not necessarily accessible.
+APA-style working references. Corporate/group attribution refers to the inspected repository material, not an assertion about paper authorship. Verify individual article authors and final publication metadata for the submission. Access dates: December 4–9, 2026 (recorded per source). Immutable GitHub snapshots were read; linked public websites were not necessarily accessible.
 
 ## Inspected sources
 
@@ -8,7 +8,7 @@ APA-style working references. Corporate/group attribution refers to the inspecte
 
 METR. (2025). *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity* [Repository material]. GitHub. https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs/blob/7ff2d7670235f531dff77eff58355bd77392f396/README.md
 
-Evidence boundary: Released data and core analysis; reproduced locally. Full paper not read. No native/cross-platform comparison.
+Evidence boundary: Released data and core analysis; reproduced locally. Full paper now separately inspected as S15. No native/cross-platform comparison.
 
 ### S2
 
@@ -48,7 +48,7 @@ Evidence boundary: Independent work in progress. Draft/model-checked labels, inc
 
 ## Unverified leads — do not cite findings yet
 
-- METR full study: https://arxiv.org/abs/2507.09089 and https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/ . Repository inspected; paper and article not retrieved.
+- METR companion article: https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/ . Article not retrieved. The full paper is now inspected as S15 below.
 - AI coding productivity candidate: https://arxiv.org/abs/2302.06590 . Direct request blocked; bibliographic details and reported effects require verification.
 - Shopify migration account candidate: https://shopify.engineering/react-native-future-mobile . Blocked; no findings extracted.
 - Mercari migration lead linked by the showcase: https://medium.com/mercari-engineering/why-we-decided-to-rewrite-our-ios-android-apps-from-scratch-in-react-native-9f1737558299 . Article not retrieved; title alone is not evidence of timing or AI motivation.
@@ -102,3 +102,11 @@ Evidence boundary: Library documentation inspected as a candidate source; insuff
 Dropbox contributors. (n.d.). *Djinni* [Repository material]. GitHub. https://github.com/dropbox/djinni/blob/4f3aa6971b2b539cfadec4df2243a268651c4de3/README.md
 
 Evidence boundary: Explains shared C++ with platform-specific Java/Objective-C and says Dropbox no longer maintains this repo. Neither app migration nor AI motivation established.
+
+## Source added December 9, 2026
+
+### S15
+
+Becker, J., Rush, N., Barnes, B., & Rein, D. (2025). *Measuring the impact of early-2025 AI on experienced open-source developer productivity* (arXiv:2507.09089v2) [Preprint]. arXiv. https://arxiv.org/abs/2507.09089v2
+
+Evidence boundary: Full PDF retrieved; relevant methods, results, empirical strategy, sensitivity and exclusion sections inspected. No independent audit of original records. See the [paper/release concordance](../docs/11-metr-paper-concordance.md), including the unresolved missing-review-time count discrepancy. This is the same study as S1, not another independent study.
