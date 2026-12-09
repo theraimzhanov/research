@@ -307,5 +307,22 @@
     ],
     "status": "inspected",
     "limits": "Full PDF retrieved; methods, results, empirical strategy, missingness sensitivity and participant exclusions inspected. Not an independent audit of original records. Paper reports 27 missing review times versus 16 in S1 pinned CSV; cause unresolved. No native/cross-platform comparison."
+  },
+  {
+    "id": "S16",
+    "author_or_group": "Peng, S., Kalliamvakou, E., Cihon, P., & Demirer, M.",
+    "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
+    "date": "2023-02-13",
+    "retrieved": "2026-12-09",
+    "version": "arXiv:2302.06590v1",
+    "files": [
+      {
+        "path": "2302.06590v1.pdf",
+        "url": "https://arxiv.org/pdf/2302.06590v1",
+        "sha256": "60d9bbb58e67a3ba5c5df28926227994086baa9767c0b0f4bc61b11035c15a9c"
+      }
+    ],
+    "status": "inspected",
+    "limits": "Full preprint main text, results and limitations read; recruitment and task figures visually inspected. Aggregate arithmetic audited only; participant-level data/code and reported intervals not reproduced. Headline is conditional on completion of one standardized task; joint task/survey counts retained separately from task-success estimate. No mobile-framework comparison or broad code-quality evaluation."
   }
 ]

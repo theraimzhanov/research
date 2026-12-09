@@ -58,3 +58,7 @@ Use public or consented tasks, keep credentials and personal data out of prompts
 ## Protocol clarification after full-paper review — December 9
 
 The [METR paper appraisal](11-metr-paper-concordance.md) motivates additional recordkeeping: collect task definitions and no-AI forecasts before randomization; save assignment deviations and actual AI use separately; distinguish self-reported time from observed time; freeze missing-data counts; and specify covariance estimators, reference distributions and bootstrap stages. Analyze assigned availability as the primary treatment. Keep participant exclusions, task failures and recording-quality exclusions separately auditable. These are proposed procedures, not completed study activities.
+
+## Completion and clock clarification — December 9, pass 2
+
+The [Copilot–METR comparison](12-copilot-metr-comparison.md) makes the outcome denominator explicit: report all assigned attempts, their completion status, timeouts and administrative missingness. Prespecify a time budget; do not give failures invented completion times or treat the cap as their true time to success. Label completer-only timing summaries as conditional. Record task completion and survey response separately, as well as elapsed, active, waiting and review time. Fix test visibility and independent quality checks before assignment; estimate assigned AI availability separately from actual tool uptake. These remain proposed procedures, not collected results.

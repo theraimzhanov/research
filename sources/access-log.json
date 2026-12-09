@@ -68,5 +68,10 @@
     "retrieved": "2026-12-09",
     "url": "https://arxiv.org/pdf/2507.09089v2",
     "result": "HTTP download succeeded on current unrestricted runtime; versioned PDF matches unversioned download SHA-256. Full PDF retrieved; selected methods/results/appendix sections inspected as S15. Earlier access failures remain historical records."
+  },
+  {
+    "retrieved": "2026-12-09",
+    "url": "https://arxiv.org/pdf/2302.06590v1",
+    "result": "HTTP download succeeded. Versioned PDF and unversioned 2302.06590 download have identical SHA-256; full main text/results/limitations inspected, Figures 1 and 4 rendered and visually checked. Registered as S16. No participant records retrieved."
   }
 ]

@@ -49,7 +49,7 @@ Evidence boundary: Independent work in progress. Draft/model-checked labels, inc
 ## Unverified leads — do not cite findings yet
 
 - METR companion article: https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/ . Article not retrieved. The full paper is now inspected as S15 below.
-- AI coding productivity candidate: https://arxiv.org/abs/2302.06590 . Direct request blocked; bibliographic details and reported effects require verification.
+- The formerly inaccessible Copilot productivity lead `2302.06590` was retrieved and inspected on December 9; it is now S16 below, not an unverified lead.
 - Shopify migration account candidate: https://shopify.engineering/react-native-future-mobile . Blocked; no findings extracted.
 - Mercari migration lead linked by the showcase: https://medium.com/mercari-engineering/why-we-decided-to-rewrite-our-ios-android-apps-from-scratch-in-react-native-9f1737558299 . Article not retrieved; title alone is not evidence of timing or AI motivation.
 - MobileDev-Bench arXiv version: https://arxiv.org/html/2603.24946 . arXiv remains blocked; an author-hosted full PDF has now been inspected as S8. Do not assume both versions are identical.
@@ -110,3 +110,9 @@ Evidence boundary: Explains shared C++ with platform-specific Java/Objective-C a
 Becker, J., Rush, N., Barnes, B., & Rein, D. (2025). *Measuring the impact of early-2025 AI on experienced open-source developer productivity* (arXiv:2507.09089v2) [Preprint]. arXiv. https://arxiv.org/abs/2507.09089v2
 
 Evidence boundary: Full PDF retrieved; relevant methods, results, empirical strategy, sensitivity and exclusion sections inspected. No independent audit of original records. See the [paper/release concordance](../docs/11-metr-paper-concordance.md), including the unresolved missing-review-time count discrepancy. This is the same study as S1, not another independent study.
+
+### S16
+
+Peng, S., Kalliamvakou, E., Cihon, P., & Demirer, M. (2023). *The impact of AI on developer productivity: Evidence from GitHub Copilot* (arXiv:2302.06590v1) [Preprint]. arXiv. https://arxiv.org/abs/2302.06590v1
+
+Evidence boundary: Full preprint main text, results and limitations read; Figures 1 and 4 visually inspected. Published aggregate means reproduce the rounded 55.8% time reduction among completers. No participant-level reproduction, independent confidence-interval calculation, mobile-stack comparison or broad code-quality evaluation. See the [study comparison](../docs/12-copilot-metr-comparison.md) for selection, denominator and measurement limitations.

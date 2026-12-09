@@ -1,3 +1,15 @@
+# Validation — December 9, 2026, second pass
+
+- Retrieved the versioned Copilot paper (S16); its PDF hash matches the source register and manual extraction. Figures 1 and 4 were rendered and visually inspected for task scope and compensation.
+- Executed `analysis/copilot_summary_audit.py`. Published rounded means yield a 55.7648% conditional time reduction, matching the reported 55.8%; joint task/survey completion arithmetic is preserved separately from author-reported task success.
+- Independently checked the mean-time calculation and joint-completion difference with exact rational arithmetic. Verified rejection of inconsistent group totals, impossible completion counts, a zero group size and a non-finite time mean.
+- Reran `analysis/reproduce_metr.py` and `analysis/metr_paper_audit.py`; compared their outputs to the previous commit. Existing METR numeric results are unchanged; only the reproduction timestamp changed.
+- `pip check` passed. All source/result JSON parsed, source IDs were unique, local Markdown file links resolved, and `git diff --check` passed.
+
+This is an aggregate arithmetic audit and primary-source appraisal. Copilot participant-level records were not retrieved; p-values, confidence intervals, outlier robustness and exact task-only success denominators were not independently reproduced. No pooled effect, original mobile experiment or new human study was performed. Other unchanged analyses were not rerun in this pass; their prior validation is recorded below.
+
+---
+
 # Validation — December 9, 2026, first pass
 
 Executed with Python 3.12.14 and the existing pinned requirements in a fresh project virtual environment:

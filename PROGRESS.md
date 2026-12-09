@@ -2,7 +2,16 @@
 
 ## Current checkpoint — December 9, 2026, America/Chicago
 
-User requested three run/improve/update passes on `theraimzhanov/research` before 07:00 today, without questions. This is pass 1. Continue on `main`, preserve existing work, validate meaningful changes and push without force. The December 6 checkpoint below is historical.
+User requested three run/improve/update passes on `theraimzhanov/research` before 07:00 today, without questions. Passes 1 and 2 are complete; one scheduled pass remains. Continue on `main`, preserve existing work, validate meaningful changes and push without force. The December 6 checkpoint below is historical.
+
+### Pass 2 completed — 03:00 scheduled run
+
+- Confirmed a clean checkout and pulled `main` with fast-forward-only; no duplicate pass 2 was present.
+- Retrieved and inspected the versioned Copilot trial preprint `arXiv:2302.06590v1` as S16. Read main text/results/limitations and visually inspected recruitment and task specification figures.
+- Added `docs/12-copilot-metr-comparison.md`, the structured extraction, and `analysis/copilot_summary_audit.py` with generated results. The 71.17/160.89-minute ratio yields a 55.7648% conditional time reduction, matching the paper's rounded 55.8%.
+- Kept joint task/survey completion counts separate from the paper's task-success estimate; preserved author-reported intervals without claiming to reproduce them. No participant observations were invented.
+- Compared task context, assignment, clocks, incentives, quality coverage and selection with METR; no pooled estimate or mobile-framework ranking. Clarified the proposed mobile study's denominator and timeout reporting.
+- Reran the METR reproduction and paper audit for the comparison; existing numerical results were unchanged. New aggregate audit, dependency check, source/link checks and diff checks passed. No new human or mobile experiment was run.
 
 ### Pass 1 completed and pushed
 
@@ -17,13 +26,13 @@ User requested three run/improve/update passes on `theraimzhanov/research` befor
 
 The selected December 9 runtime reports unrestricted network access, and direct arXiv PDF requests succeeded. The December 4–5 proxy failures below are historical; no environment change is needed for the successful arXiv request. Other previously blocked domains have not all been retested.
 
-1. Next pass: retrieve and critically inspect the contrasting productivity study at the existing lead `https://arxiv.org/abs/2302.06590`; verify version, authors, task, participants, exclusions and outcome definitions. Compare settings with METR, without treating them as mobile-stack comparisons or pooling incompatible outcomes.
-2. Later pass: investigate the METR code/data version history to understand missing-review counts; inspect available MobileDev-Bench task/run artifacts or extend balanced primary-source coverage as feasible.
+1. Final scheduled pass: investigate METR code/data version history to understand the paper's 27 missing-review entries versus 16 in the pinned CSV; inspect available MobileDev-Bench task/run artifacts or extend balanced primary-source coverage as feasible.
+2. The Copilot primary-source appraisal is complete as S16. Participant-level records/code, exact task-only success denominators and independent uncertainty reproduction remain unavailable in this pass; do not claim they were verified.
 3. Continue the existing four-week plan. Do not claim original human or mobile experiments were run. Use documented assumptions instead of asking questions for routine research choices.
 
 ### Requested timing
 
-Pass 1 completed in this active chat. The scheduling service confirmed an active automation on December 9 at 06:42 UTC: two follow-up starts at 03:00 and 06:00 America/Chicago on December 9, using a three-hour recurrence with COUNT=2. These are scheduled starts, not completed work or a guarantee of completion by 07:00. The automation inherits this chat’s environment selection and follows the current checkpoint. Before each pass, inspect this file and recent commits to avoid duplicate work; record each completed pass. No quota-renewal monitor is configured.
+Pass 1 completed in the original active chat; pass 2 completed during the 03:00 scheduled run. The remaining scheduled start is 06:00 America/Chicago today. The scheduling service confirmed an active automation on December 9 at 06:42 UTC: two follow-up starts at 03:00 and 06:00 America/Chicago on December 9, using a three-hour recurrence with COUNT=2. These are scheduled starts, not completed work or a guarantee of completion by 07:00. The automation inherits this chat’s environment selection and follows the current checkpoint. Before each pass, inspect this file and recent commits to avoid duplicate work; record each completed pass. No quota-renewal monitor is configured.
 
 ---
 

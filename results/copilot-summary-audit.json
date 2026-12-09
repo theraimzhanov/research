@@ -1,0 +1,35 @@
+{
+  "source_id": "S16",
+  "scope": "Arithmetic from published rounded aggregates; not a participant-level reproduction",
+  "conditional_completion_time": {
+    "copilot_to_control_mean_ratio": 0.4423519174591336,
+    "difference_minutes": -89.71999999999998,
+    "relative_time_change_percent": -55.76480825408664,
+    "time_reduction_percent": 55.76480825408664,
+    "reported_reduction_percent": 55.8,
+    "matches_reported_reduction_to_one_decimal": true,
+    "reported_reduction_ci95_percent_not_recomputed": [
+      21,
+      89
+    ],
+    "reciprocal_mean_time_ratio": 2.260643529577069,
+    "reciprocal_interpretation": "A units illustration only: inverse ratio of group mean completion times, not observed throughput or an average individual speedup."
+  },
+  "joint_task_and_survey_completion": {
+    "copilot_fraction": 0.7777777777777778,
+    "control_fraction": 0.7,
+    "difference_percentage_points": 7.777777777777784,
+    "randomized_not_in_joint_completion_count": 25,
+    "qualification": "Do not label the remaining participants task failures: task-only success and survey nonresponse are not separated by these aggregate counts."
+  },
+  "paper_reported_task_success": {
+    "difference_percentage_points": 7,
+    "ci95_percentage_points_not_recomputed": [
+      -11.0,
+      25.0
+    ],
+    "qualification": "Retained independently of the joint completion calculation; exact task-only counts and interval calculation were not recovered."
+  },
+  "limits": "Conditioning on task completion can select different populations after randomization. No missing times imputed, no p-value or confidence interval recomputed, no pooled METR/Copilot effect estimated.",
+  "extraction_sha256": "11f88e0753bcf8679e319f9691fa4186315dee64668f5fee5843cea9cf611758"
+}

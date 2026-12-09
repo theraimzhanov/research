@@ -1,0 +1,27 @@
+{
+  "source_id": "S16",
+  "version": "arXiv:2302.06590v1",
+  "paper_sha256": "60d9bbb58e67a3ba5c5df28926227994086baa9767c0b0f4bc61b11035c15a9c",
+  "extraction_method": "Single-reviewer manual extraction from PDF text; Figures 1 and 4 also rendered and visually inspected. Participant-level data not obtained.",
+  "claims": {
+    "offers_sent": {"value": 166, "locator": "Results, p. 5"},
+    "randomized_developers": {"value": 95, "locator": "Results, p. 5"},
+    "assigned_copilot": {"value": 45, "locator": "Results, p. 5"},
+    "assigned_control": {"value": 50, "locator": "Results, p. 5"},
+    "completed_task_and_survey_per_group": {"value": 35, "locator": "Results, p. 5", "qualification": "Read as 35 in each group. This is a joint task-and-survey count, not independently verified task-only success data."},
+    "copilot_mean_minutes_among_completers": {"value": 71.17, "locator": "Results, p. 5"},
+    "control_mean_minutes_among_completers": {"value": 160.89, "locator": "Results, p. 5"},
+    "reported_time_reduction_percent": {"value": 55.8, "locator": "Results, p. 5"},
+    "reported_reduction_ci95_percent": {"value": [21, 89], "locator": "Results, p. 5", "qualification": "Author-reported interval; not recomputed from participant data."},
+    "reported_t_test_p_value": {"value": 0.0017, "locator": "Results, p. 5"},
+    "reported_success_difference_percentage_points": {"value": 7, "locator": "Results, pp. 5–6"},
+    "reported_success_difference_ci95_proportion": {"value": [-0.11, 0.25], "locator": "Results, p. 6"},
+    "treated_without_completed_copilot_signup": {"value": 5, "locator": "Study Design, p. 3", "qualification": "The paper says five began without Copilot; do not assume their completion outcomes."},
+    "acceptance_test_count": {"value": 12, "locator": "Study Design, p. 4"},
+    "control_outliers_above_300_minutes": {"value": 4, "locator": "Results, p. 5"},
+    "task_definition": {"value": "Toy HTTP request/response string engine in JavaScript; real network requests not required", "locator": "Figure 4, p. 14, visually inspected"},
+    "clock_definition": {"value": "Repository creation to first commit passing all twelve tests", "locator": "Study Design, p. 4"},
+    "quality_scope": {"value": "Authors explicitly say effects on code quality were not examined", "locator": "Discussion, p. 8"},
+    "speed_incentive_usd": {"value": [20, 160], "locator": "Figure 1, p. 11, visually inspected", "qualification": "Posted completion payments depend on speed; unsuccessful candidates are paid less. Not hourly compensation."}
+  }
+}

@@ -12,3 +12,7 @@ Table 9's reported percentages and nominal task counts are retained separately. 
 ## METR paper claims — December 9
 
 `metr-paper-v2.json` contains selected claims manually extracted from S15's versioned PDF text, with printed page and section locators. The paper checksum is recorded; the PDF is cached locally and not redistributed. These claims are compared to S1's released CSV by `analysis/metr_paper_audit.py`. This is a single-reviewer extraction, not independent double entry. Paper counts are preserved even when they disagree with the CSV.
+
+## Copilot aggregate claims — December 9, pass 2
+
+`copilot-paper-v1.json` records selected claims from S16, including page locators, the versioned PDF checksum, timing definitions, recruitment counts and limitations. Figures 1 and 4 were rendered and visually inspected. This is single-reviewer extraction. `analysis/copilot_summary_audit.py` checks arithmetic from published rounded aggregates; it does not reconstruct participant observations or infer task-only failures from joint task/survey completion counts.

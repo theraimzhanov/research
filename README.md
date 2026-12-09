@@ -2,11 +2,13 @@
 
 University research project based on **Project 2** of the supplied proposal. Working question: **Under what conditions does generative AI change the relative cost and quality of native and cross-platform mobile development?**
 
-**Status: three evidence installments plus ten additional research proposals, December 4–9, 2026. Not a completed paper or systematic review.** Literature access is incomplete, and no original mobile experiments have been run. The proposal's industry-wide migration claim and “over 40%” improvement are hypotheses, not findings.
+**Status: four evidence installments plus ten additional research proposals, December 4–9, 2026. Not a completed paper or systematic review.** Literature access is incomplete, and no original mobile experiments have been run. The proposal's industry-wide migration claim and “over 40%” improvement are hypotheses, not findings.
 
 ## Latest installment
 
-Read the [December 9 METR full-paper appraisal and release audit](docs/11-metr-paper-concordance.md): all existing analyses rerun, paper methods verified, and discrepancies recorded.
+Read the [Copilot–METR study comparison (December 9, pass 2)](docs/12-copilot-metr-comparison.md): the positive Copilot trial, an aggregate arithmetic audit, and the measurement/selection differences that prevent a pooled or mobile-stack conclusion.
+
+The [METR full-paper appraisal and release audit (pass 1)](docs/11-metr-paper-concordance.md) documents reproduced analyses and paper/data differences.
 
 The [ten additional research ideas (December 6)](docs/10-ten-additional-research-ideas.md) each include a hypothesis, experiment, outcomes, limitations, and feasibility assessment. These are proposals; no new experiments have been run.
 
@@ -25,6 +27,7 @@ Start with the [December 5 synthesis](docs/05-second-installment.md), then the [
 
 ## What has actually been done
 
+- Retrieved and appraised the Copilot trial, audited its published mean-time arithmetic, and compared its design with METR without pooling effects.
 - Retrieved and appraised the METR full paper, checked its released-data counts, and reproduced two extreme-imputation scenarios.
 - Inspected primary repository documentation at pinned commits; recorded source hashes and limits in [the source register](sources/register.json).
 - Reproduced METR's published regression using its released data/code: approximately 18.8% longer completion time with AI allowed in that study. This is **not** a native/cross-platform comparison.
@@ -46,6 +49,7 @@ python3 -m venv .venv
 .venv/bin/python analysis/reproduce_metr.py
 .venv/bin/python analysis/metr_sensitivity.py
 .venv/bin/python analysis/metr_paper_audit.py
+.venv/bin/python analysis/copilot_summary_audit.py
 .venv/bin/python analysis/benchmark_audit.py
 .venv/bin/python analysis/cost_sensitivity.py
 .venv/bin/python analysis/make_figures.py
