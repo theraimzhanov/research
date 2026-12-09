@@ -4,8 +4,9 @@
 
 User requested three run/improve/update passes on `theraimzhanov/research` before 07:00 today, without questions. This is pass 1. Continue on `main`, preserve existing work, validate meaningful changes and push without force. The December 6 checkpoint below is historical.
 
-### Pass 1 completed locally
+### Pass 1 completed and pushed
 
+- Research update committed and pushed as `b865e4ed6ff836e347a31360e8a7a863496db456`; remote main was verified at that commit before this scheduling-only checkpoint.
 - Installed the existing pinned dependencies in a fresh Python 3.12.14 virtual environment and reran all five existing scripts successfully. Existing numeric outputs and figures reproduce; run timestamps are refreshed.
 - Retrieved METR paper arXiv:2507.09089v2 directly, verified its versioned PDF hash and inspected relevant methods, results, sensitivity, empirical strategy and participant exclusions. Registered it as S15; S1 remains the released code/data source for the same study.
 - Added `docs/11-metr-paper-concordance.md`, a structured extraction, and `analysis/metr_paper_audit.py` with output in `results/metr-paper-audit.json`.
@@ -22,7 +23,7 @@ The selected December 9 runtime reports unrestricted network access, and direct 
 
 ### Requested timing
 
-Pass 1 runs in this active chat. The requested follow-up times are 03:00 and 06:00 America/Chicago on December 9, with a two-occurrence schedule ending before 07:00. Scheduling confirmation is pending; do not treat future passes as completed. No quota-renewal monitor is configured.
+Pass 1 completed in this active chat. The scheduling service confirmed an active automation on December 9 at 06:42 UTC: two follow-up starts at 03:00 and 06:00 America/Chicago on December 9, using a three-hour recurrence with COUNT=2. These are scheduled starts, not completed work or a guarantee of completion by 07:00. The automation inherits this chat’s environment selection and follows the current checkpoint. Before each pass, inspect this file and recent commits to avoid duplicate work; record each completed pass. No quota-renewal monitor is configured.
 
 ---
 
